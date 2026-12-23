@@ -2,27 +2,26 @@
     "page_title": "Kontak & Konsultasi",
     "pageKey": "kontak",
     "meta": {
-        "description": "Hubungi Tekoala via WhatsApp untuk daftar kelas, konsultasi jasa website & digital marketing, atau pelatihan instansi. Makassar & Mamuju Tengah.",
+        "description": "Hubungi Tekoala via WhatsApp untuk konsultasi pembuatan website, aplikasi custom, sistem informasi desa, AI automation, atau pelatihan in-house. Makassar & Mamuju Tengah.",
         "path": "kontak"
     },
     "breadcrumb": {
         "title": "Hubungi Kami",
-        "description": "Mau daftar kelas, butuh website, atau ingin mengadakan pelatihan? Kirim pesan, kami balas secepatnya.",
+        "description": "Butuh website, aplikasi bisnis, sistem desa, atau pelatihan tim? Kirim pesan, tim kami balas secepatnya.",
         "current": "Kontak"
     },
     "contact": {
         "subTitle": "Konsultasi Gratis",
-        "title": "Kirim Pesan ke Kami",
-        "description": "Isi form di bawah, pesan Anda akan langsung terkirim ke WhatsApp admin kami.",
+        "title": "Ceritakan Proyek Anda",
+        "description": "Isi form di bawah, pesan Anda akan langsung terkirim ke WhatsApp tim kami.",
         "options": [
-            "Bootcamp Web Development",
-            "Bootcamp Digital Marketing",
-            "Bootcamp AI Specialist",
-            "Bootcamp Data Analytics",
-            "Kelas Singkat / Workshop",
-            "Pelatihan Instansi & Desa",
-            "Jasa Pembuatan Website",
-            "Jasa Digital Marketing",
+            "Website Company Profile / Landing Page",
+            "Toko Online / E-Commerce",
+            "Aplikasi Bisnis & Sistem Custom",
+            "Website & Sistem Informasi Desa",
+            "AI Automation & Chatbot",
+            "Digital Marketing & SEO",
+            "Corporate & Instansi Training (Tekoala Skills)",
             "Lainnya"
         ]
     },

@@ -11,8 +11,9 @@
             <div class="col-xl-6 offset-xl-1 col-lg-7">
                 <div class="about-style-six-info text-scroll-animation">
                     <div class="info">
+                        {{#if this.subTitle}}<h4 class="sub-title">{{this.subTitle}}</h4>{{/if}}
                         <div class="d-flex">
-                            <a href="{{this.url}}"><img src="../../assets/img/icon/arrow.png" alt=""></a>
+                            <a href="{{this.url}}"{{#if this.external}} target="_blank" rel="noopener"{{/if}}><img src="../../assets/img/icon/arrow.png" alt=""></a>
                             <h2 class="title text">{{this.title}}</h2>
                         </div>
                         <p class="text">
@@ -22,7 +23,7 @@
                     <ul class="service-list">
                         {{#each this.list}}
                         <li>
-                            <a href="{{../url}}">
+                            <a href="{{../url}}"{{#if ../external}} target="_blank" rel="noopener"{{/if}}>
                                 <div class="icon">
                                     <i class="fas fa-long-arrow-right"></i>
                                 </div>
@@ -32,6 +33,13 @@
                         </li>
                         {{/each}}
                     </ul>
+                    {{#if this.buttonLabel}}
+                    <div class="mt-30">
+                        <a class="btn-animation" href="{{this.url}}"{{#if this.external}} target="_blank" rel="noopener"{{/if}} data-track="skills_unit_click">
+                            <i class="fas fa-arrow-right"></i> <span>{{this.buttonLabel}}</span>
+                        </a>
+                    </div>
+                    {{/if}}
                 </div>
             </div>
         </div>

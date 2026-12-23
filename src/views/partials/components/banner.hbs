@@ -34,46 +34,23 @@
                 </div>
             </div>
             <div class="col-xl-4 offset-xl-1">
-                <div class="card-style-one hero-card{{#if (hasUpcomingEvents @root.events)}} has-speaker{{/if}}">
-                    {{#with (upcomingEvents @root.events) as |list|}}
-                    {{#each list}}
-                    {{#if @first}}
-                    <!-- Event terdekat (otomatis hilang setelah selesai, diganti kartu mentor) -->
-                    <div class="hero-event" data-event-start="{{this.start}}" data-event-end="{{this.end}}">
-                        <div class="hero-speaker">
-                            {{#if this.speakerImage}}<img class="hero-speaker-photo" src="{{this.speakerImage}}" alt="{{this.speaker}}, {{this.speakerRole}}">{{/if}}
-                            <div class="hero-speaker-name">
-                                <span>Pembicara</span>
-                                <strong>{{this.speaker}}</strong>
-                                <small>{{this.speakerRole}}</small>
-                            </div>
-                        </div>
-                        <span class="hero-event-label"><span class="dot" aria-hidden="true"></span><span data-event-status>Event {{this.dayLabel}} ini</span></span>
-                        <h3>{{this.title}}</h3>
-                        <p class="hero-event-when"><i class="far fa-calendar-alt"></i> {{this.dayLabel}}, {{isoDay this.start}} {{isoMonth this.start}} · {{this.timeLabel}}</p>
-                        <div class="hero-countdown" data-countdown="{{this.start}}">
-                            <div><strong data-cd="d">--</strong><span>hari</span></div>
-                            <div><strong data-cd="h">--</strong><span>jam</span></div>
-                            <div><strong data-cd="m">--</strong><span>menit</span></div>
-                            <div><strong data-cd="s">--</strong><span>detik</span></div>
-                        </div>
-                        <a class="hero-event-cta" href="/daftar?item={{slug this.title}}" data-track="event_notice_click" data-track-event-name="{{this.title}}" data-track-location="hero">
-                            Daftar {{this.price}} <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                    {{/if}}
-                    {{/each}}
-                    {{/with}}
-
-                    <!-- Cadangan saat tidak ada event: mentor & BNSP -->
-                    <div class="hero-fallback" data-event-fallback{{#if (hasUpcomingEvents @root.events)}} hidden{{/if}}>
+                <div class="card-style-one hero-card">
+                    <div class="hero-fallback">
                         <div class="hero-avatars">
                             {{#each @root.team.items}}
                             <img src="{{this.image}}" alt="{{this.name}}" style="--i: {{@index}}">
                             {{/each}}
                         </div>
-                        <h3>Diajar Trainer Bersertifikasi BNSP &amp; Praktisi Aktif</h3>
-                        <a class="hero-event-cta" href="#mentor">Kenali Mentor <i class="fas fa-arrow-right"></i></a>
+                        {{#if this.card.badge}}
+                        <span class="hero-event-label"><span class="dot" aria-hidden="true"></span><span>{{this.card.badge}}</span></span>
+                        {{/if}}
+                        <h3>{{#if this.card.title}}{{this.card.title}}{{else}}Dibangun oleh Tim Engineer &amp; Praktisi Aktif{{/if}}</h3>
+                        {{#if this.card.description}}
+                        <p class="hero-event-when">{{this.card.description}}</p>
+                        {{/if}}
+                        <a class="hero-event-cta" href="{{#if this.card.url}}{{this.card.url}}{{else}}/kontak{{/if}}"{{#if this.card.external}} target="_blank" rel="noopener"{{/if}} data-track="hero_card_cta" data-track-location="hero">
+                            {{#if this.card.cta}}{{this.card.cta}}{{else}}Konsultasi Proyek{{/if}} <i class="fas fa-arrow-right"></i>
+                        </a>
                     </div>
                 </div>
             </div>

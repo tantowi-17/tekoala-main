@@ -1,0 +1,241 @@
+{
+    "page_title": "Jasa Pembuatan Website Pemerintahan & Instansi Sulawesi Barat",
+    "pageKey": "layanan",
+    "meta": {
+        "title": "Jasa Pembuatan Website Pemerintahan & Desa Sulawesi Barat | Tekoala",
+        "description": "Jasa pembuatan website pemerintahan, dinas/OPD, PPID, sistem informasi desa, dan bisnis di seluruh Sulawesi Barat: Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, dan Mamasa.",
+        "path": "jasa-website-sulawesi-barat"
+    },
+    "breadcrumb": {
+        "title": "Jasa Pembuatan Website Sulawesi Barat",
+        "description": "Partner pengembangan website resmi pemerintahan daerah, dinas/OPD, kecamatan, desa, BUMD, dan bisnis di seluruh 6 kabupaten Provinsi Sulawesi Barat.",
+        "current": "Jasa Website Sulawesi Barat"
+    },
+    "services": {
+        "id": "layanan-pemerintahan",
+        "subTitle": "Solusi Instansi & Pemerintahan",
+        "title": "Website & Sistem Informasi untuk Pemda, OPD & Desa",
+        "items": [
+            {
+                "url": "/kontak",
+                "icon": "../../assets/img/icon/19.png",
+                "label": "Pemerintahan & OPD",
+                "title": "Website Resmi Dinas, Badan & Instansi Daerah",
+                "description": "Portal informasi publik yang cepat, aman, responsif, dan mendukung keterbukaan informasi (PPID) serta standar layanan pemerintahan daerah.",
+                "list": [
+                    "Portal OPD, Dinas, Badan & Kecamatan",
+                    "Halaman PPID, Transparansi Anggaran & Produk Hukum",
+                    "Integrasi Pengaduan, Survei Kepuasan & Berita Daerah"
+                ],
+                "image": "../../assets/img/illustration/4.png"
+            },
+            {
+                "url": "/digital-desa",
+                "icon": "../../assets/img/icon/17.png",
+                "label": "Digitalisasi Desa",
+                "title": "Website Resmi & Sistem Informasi Desa",
+                "description": "Solusi terpadu website profil desa, statistik kependudukan, APBDes, persuratan digital, peta wilayah, hingga pelatihan operator desa.",
+                "list": [
+                    "Website Profil, Statistik Penduduk & IDM/SDGs",
+                    "Persuratan Digital Otomatis & Layanan Mandiri",
+                    "Pelatihan & Pendampingan Perangkat Desa di Lokasi"
+                ],
+                "image": "../../assets/img/illustration/2.png"
+            },
+            {
+                "url": "/layanan#layanan",
+                "icon": "../../assets/img/icon/18.png",
+                "label": "Aplikasi & Microsite",
+                "title": "Sistem Custom, E-Journal & Microsite Kegiatan Daerah",
+                "description": "Pengembangan aplikasi operasional custom, dashboard pelaporan, portal jurnal/kampus, hingga microsite resmi HUT kabupaten dan acara daerah.",
+                "list": [
+                    "Dashboard Monitoring & Pelaporan Instansi",
+                    "Microsite Event & HUT Kabupaten (seperti Baleona HUT Mateng)",
+                    "Aplikasi Bisnis, Koperasi & BUMDes"
+                ],
+                "image": "../../assets/img/illustration/3.png"
+            }
+        ]
+    },
+    "areas": {
+        "id": "cakupan-wilayah",
+        "bg": "bg-gray",
+        "subTitle": "Cakupan Layanan Sulawesi Barat",
+        "title": "Melayani Seluruh 6 Kabupaten di Sulawesi Barat",
+        "description": "Berbasis langsung di Tobadak (Mamuju Tengah) dan Makassar, tim Tekoala siap melayani koordinasi online maupun kunjungan pendampingan langsung ke lokasi instansi dan desa di seluruh Sulawesi Barat.",
+        "items": [
+            {
+                "tag": "Ibu Kota Provinsi",
+                "name": "Kabupaten Mamuju",
+                "description": "Layanan pembuatan website OPD provinsi & kabupaten, portal PPID, aplikasi layanan publik, instansi vertikal, kampus, serta website bisnis di Mamuju.",
+                "highlights": [
+                    "Website Pemprov, Dinas/OPD & Instansi Mamuju",
+                    "Portal Layanan Publik, PPID & Berita Daerah",
+                    "Aplikasi Custom & Website Kampus/Bisnis"
+                ]
+            },
+            {
+                "tag": "Basis Tim Lapangan",
+                "name": "Kabupaten Mamuju Tengah",
+                "description": "Tim kami berbasis di Kecamatan Tobadak dan telah dipercaya membangun website desa, organisasi budaya, hingga microsite HUT ke-14 Mamuju Tengah.",
+                "highlights": [
+                    "Website & Sistem Informasi Desa (Tobadak, Palongaan, dll.)",
+                    "Microsite Event Daerah & Organisasi (Baleona, IKACANGA)",
+                    "Kunjungan & Pelatihan Operator Langsung ke Kantor"
+                ]
+            },
+            {
+                "tag": "Sulawesi Barat",
+                "name": "Kabupaten Polewali Mandar",
+                "description": "Jasa pembuatan website resmi pemerintah daerah, desa, kecamatan, sekolah, UMKM unggulan, hingga sistem informasi bisnis di Polewali Mandar (Polman).",
+                "highlights": [
+                    "Website Dinas, Kecamatan & Pemerintah Desa Polman",
+                    "Website UMKM, Koperasi & Wisata Daerah",
+                    "Pendampingan Pengelolaan & Optimasi SEO Lokal"
+                ]
+            },
+            {
+                "tag": "Sulawesi Barat",
+                "name": "Kabupaten Majene",
+                "description": "Pengembangan website instansi pemerintahan, portal akademik/kampus, e-journal OJS, website desa, serta solusi digital bisnis di Kabupaten Majene.",
+                "highlights": [
+                    "Website Pemerintahan, Desa & Lembaga Pendidikan",
+                    "Portal E-Journal Ilmiah (OJS) & Sistem Akademik",
+                    "Aplikasi Web Custom & Pelatihan Tim"
+                ]
+            },
+            {
+                "tag": "Sulawesi Barat",
+                "name": "Kabupaten Pasangkayu",
+                "description": "Solusi website resmi pemerintahan, digitalisasi desa, serta aplikasi operasional agribisnis & perkebunan (seperti sistem timbangan sawit) di Pasangkayu.",
+                "highlights": [
+                    "Website OPD, Kecamatan & Desa Pasangkayu",
+                    "Sistem Operasional Perkebunan & Timbangan Sawit",
+                    "Pelatihan & Maintenance Jarak Jauh / On-Site"
+                ]
+            },
+            {
+                "tag": "Sulawesi Barat",
+                "name": "Kabupaten Mamasa",
+                "description": "Jasa pembuatan website pemerintahan daerah, desa wisata, promosi pariwisata & budaya, serta sistem informasi pelayanan publik di Kabupaten Mamasa.",
+                "highlights": [
+                    "Website Pemerintah Daerah, Desa & Desa Wisata",
+                    "Portal Promosi Pariwisata & Budaya Lokal",
+                    "Pelatihan Pengelolaan Konten Mandiri"
+                ]
+            }
+        ]
+    },
+    "sulbarPortfolio": {
+        "id": "portofolio-sulbar",
+        "subTitle": "Portofolio Nyata di Sulawesi Barat",
+        "title": "Karya Kami yang Sudah Berjalan di Sulbar",
+        "moreUrl": "/portofolio",
+        "moreLabel": "Lihat Semua 14 Portofolio",
+        "items": [
+            {
+                "image": "../../assets/img/portfolio/proyek/baleona.jpg",
+                "category": "Microsite Branding · Mamuju Tengah",
+                "filter": "website",
+                "title": "Baleona: Logo HUT ke-14 Mamuju Tengah",
+                "description": "Microsite resmi filosofi logo HUT ke-14 Kabupaten Mamuju Tengah lengkap dengan palet warna, unduh logo, dan photo booth.",
+                "tech": ["HTML", "CSS", "JavaScript", "AOS"],
+                "url": "/proyek-baleona"
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/tabeq.jpg",
+                "category": "AI & Bahasa Daerah · Mamuju",
+                "filter": "aplikasi",
+                "title": "Tabeq.id: Kamus & AI Bahasa Mamuju",
+                "description": "Chatbot AI dan kamus digital Bahasa Mamuju berbasis Kamus Umum (2018), lengkap dengan penerjemah dan Aksara Lontara.",
+                "tech": ["AI / LLM", "Web App", "Tailwind CSS"],
+                "url": "/proyek-tabeq"
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/digital-desa.jpg",
+                "category": "Website & Sistem Desa · Tobadak",
+                "filter": "sistem-desa",
+                "title": "Website Resmi Desa Tobadak",
+                "description": "Website resmi dan sistem informasi Desa Tobadak, Kec. Tobadak, Kab. Mamuju Tengah: profil, statistik, PPID, dan layanan mandiri.",
+                "tech": ["PHP", "jQuery", "Alpine.js", "Leaflet"],
+                "url": "/digital-desa"
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/palongaan.jpg",
+                "category": "Website & Sistem Desa · Palongaan",
+                "filter": "sistem-desa",
+                "title": "Website Resmi Desa Palongaan",
+                "description": "Website resmi Desa Palongaan, Kec. Tobadak, Kab. Mamuju Tengah dengan profil, APBDes, statistik, PPID, dan pengaduan.",
+                "tech": ["PHP", "Bootstrap", "jQuery", "Alpine.js"],
+                "url": "/proyek-palongaan"
+            }
+        ]
+    },
+    "process": {
+        "bg": "bg-gray",
+        "subTitle": "Alur Kerja Instansi",
+        "title": "Proses Pengerjaan Terstruktur & Transparan",
+        "items": [
+            {
+                "imgRegular": "../../assets/img/icon/5.png",
+                "imgLight": "../../assets/img/icon/27.png",
+                "title": "Diskusi & Kebutuhan",
+                "description": "Pemetaan kebutuhan OPD, instansi, atau desa sesuai regulasi layanan publik dan anggaran."
+            },
+            {
+                "imgRegular": "../../assets/img/icon/6.png",
+                "imgLight": "../../assets/img/icon/28.png",
+                "title": "Proposal & Perencanaan",
+                "description": "Penyusunan ruang lingkup fitur, desain tampilan, estimasi biaya, dan jadwal pengerjaan."
+            },
+            {
+                "imgRegular": "../../assets/img/icon/7.png",
+                "imgLight": "../../assets/img/icon/29.png",
+                "title": "Development & Uji Coba",
+                "description": "Pembangunan website/sistem, pengujian keamanan & tampilan, serta revisi bersama tim instansi."
+            },
+            {
+                "imgRegular": "../../assets/img/icon/8.png",
+                "imgLight": "../../assets/img/icon/30.png",
+                "title": "Serah Terima & Bimtek",
+                "description": "Launching online, serah terima akses penuh, serta bimbingan teknis agar operator dapat mengelola mandiri."
+            }
+        ]
+    },
+    "testimonial": {
+        "title": "Kata Mitra di Sulawesi Barat",
+        "types": [
+            "klien",
+            "alumni"
+        ]
+    },
+    "faq": {
+        "bg": "bg-gray",
+        "subTitle": "FAQ Pemerintahan & Instansi",
+        "title": "Pertanyaan yang Sering Diajukan",
+        "items": [
+            {
+                "q": "Apakah Tekoala melayani pembuatan website untuk pemerintahan dan desa di seluruh Sulawesi Barat?",
+                "a": "Ya. Kami melayani instansi pemerintah daerah, dinas/OPD, kecamatan, pemerintah desa, sekolah, dan BUMD di seluruh 6 kabupaten Sulawesi Barat: Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, dan Mamasa."
+            },
+            {
+                "q": "Apakah bisa kunjungan langsung ke kantor instansi atau desa untuk presentasi & pelatihan operator?",
+                "a": "Bisa. Tim kami berbasis di Mamuju Tengah (Tobadak) dan Makassar sehingga memudahkan koordinasi tatap muka, demo sistem, maupun bimbingan teknis (bimtek) pengelolaan website langsung di lokasi."
+            },
+            {
+                "q": "Apakah website desa & instansi bisa menggunakan domain resmi .desa.id atau .go.id?",
+                "a": "Bisa. Kami membantu persiapan teknis deployment hingga integrasi ke domain resmi instansi (.go.id) maupun domain resmi desa (.desa.id) sesuai prosedur pendaftaran yang berlaku."
+            },
+            {
+                "q": "Apakah sudah termasuk pelatihan agar perangkat desa atau staf OPD bisa mengupdate konten sendiri?",
+                "a": "Ya. Setiap proyek website pemerintahan dan desa sudah dilengkapi dashboard admin yang mudah digunakan beserta sesi pelatihan operator dan pendampingan pasca-launch."
+            }
+        ]
+    },
+    "cta": {
+        "subTitle": "Konsultasi Instansi & Pemda Sulbar",
+        "title": "Butuh Website Pemerintahan atau Desa di Sulawesi Barat?",
+        "description": "Diskusikan kebutuhan website OPD, PPID, atau sistem informasi desa Anda bersama tim kami — konsultasi awal gratis.",
+        "button": "Hubungi Tim Tekoala"
+    }
+}

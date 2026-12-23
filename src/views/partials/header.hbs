@@ -68,7 +68,7 @@
                                         <div class="simple-menu">
                                             <ul class="simple-menu-list">
                                                 {{#each nav}}
-                                                <li{{#if (eq this.key @root.pageKey)}} class="active"{{/if}}><a href="{{this.url}}">{{this.label}}</a></li>
+                                                <li{{#if (eq this.key @root.pageKey)}} class="active"{{/if}}><a href="{{this.url}}"{{#if this.external}} target="_blank" rel="noopener"{{/if}}>{{this.label}}{{#if this.external}} <i class="fas fa-external-link-alt" style="font-size: 0.6em; vertical-align: super;"></i>{{/if}}</a></li>
                                                 {{/each}}
                                             </ul>
                                         </div>

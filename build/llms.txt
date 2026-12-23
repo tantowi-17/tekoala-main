@@ -1,29 +1,10 @@
-# Tekoala Academy & Digital Agency
+# Tekoala — Web & Software Development
 
-> Tekoala adalah tempat belajar skill digital sekaligus partner pengembangan website dan digital marketing untuk bisnis, UMKM, dan instansi di Indonesia.
+> Tekoala adalah partner pengembangan website, sistem informasi, aplikasi custom, dan solusi digital untuk bisnis, UMKM, serta instansi & desa di Indonesia. Didukung unit edukasi Tekoala Skills (skills.tekoala.id).
 
-Tekoala menyediakan dua hal: (1) pelatihan dan bootcamp skill digital (web development, digital marketing, AI, data analytics) untuk individu, UMKM, perangkat desa, dan instansi; (2) jasa pembuatan website, aplikasi, dan digital marketing untuk bisnis dan instansi. Berbasis di Kec. Tamalanrea, Kota Makassar, Sulawesi Selatan dan Kec. Tobadak, Kabupaten Mamuju Tengah, Sulawesi Barat, melayani seluruh Indonesia (online).
+Tekoala berfokus pada pengembangan website, aplikasi bisnis custom, website pemerintahan/OPD, sistem informasi desa & instansi, serta AI automation & digital marketing. Berbasis di Kec. Tamalanrea, Kota Makassar, Sulawesi Selatan dan Kec. Tobadak, Kabupaten Mamuju Tengah, Sulawesi Barat, melayani khusus wilayah Sulawesi Barat (Kabupaten Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, dan Mamasa), Makassar/Sulawesi Selatan, hingga seluruh Indonesia. Unit edukasi dan pelatihan beroperasi di Tekoala Skills (https://skills.tekoala.id).
 
-## Event Mendatang
-
-- **Sharing Session: Jadi AI Engineer** bersama Tantowi (Founder · Software Engineer): Minggu, 15 November 2026, 19.00 – 21.00 WITA. Online (Zoom / Google Meet). Gratis (Internal komunitas Tekoala). Ngobrol santai soal jalan dari software engineer ke AI engineer: bikin chatbot & AI agent sendiri, tools, dan jalur karier AI engineer. Daftar via WhatsApp https://wa.me/6282366667326.
-- **Sharing Session: Jualan lewat Sosmed** bersama Gede Wardaya (Founder · Digital Marketing): Minggu, 22 November 2026, 19.00 – 21.00 WITA. Online (Zoom / Google Meet). Gratis (Internal komunitas Tekoala). Ngobrol santai soal jualan lewat media sosial: strategi konten yang bikin orang beli, caption & iklan singkat yang menjual, dan mengubah followers jadi pembeli. Daftar via WhatsApp https://wa.me/6282366667326.
-- **Sharing Session: AI untuk Bisnis** bersama Muhammad Awaluddin (Founder · AI Specialist): Minggu, 29 November 2026, 19.00 – 21.00 WITA. Online (Zoom / Google Meet). Gratis (Internal komunitas Tekoala). Ngobrol santai soal AI di sisi bisnis: AI untuk promosi & konten jualan, chatbot WhatsApp untuk layanan pelanggan, dan otomasi admin & laporan usaha. Daftar via WhatsApp https://wa.me/6282366667326.
-
-## Program Pelatihan
-
-- **Bootcamp Web Development** (Bootcamp, 10 Minggu, level Pemula, bidang Web Development): HTML, CSS, JavaScript, React, backend & database, hingga deploy. Lulus dengan 3 proyek portofolio. Biaya: Segera Hadir.
-- **Bootcamp Digital Marketing** (Bootcamp, 8 Minggu, level Pemula - Menengah, bidang Digital Marketing): Strategi konten, copywriting, Meta & TikTok Ads, Google Ads, SEO, dan analitik dengan praktik budget iklan nyata. Biaya: Segera Hadir.
-- **Bootcamp AI Specialist** (Bootcamp, 6 Minggu, level Pemula - Menengah, bidang AI): Prompt engineering, AI untuk konten & riset, otomasi workflow (n8n/Zapier), hingga membangun chatbot dan AI agent sederhana. Biaya: Segera Hadir.
-- **Bootcamp Data Analytics** (Bootcamp, 8 Minggu, level Pemula, bidang Data): Spreadsheet, SQL, Python dasar, dan dashboard Looker Studio/Power BI. Lulus dengan portofolio analisis data studi kasus nyata. Biaya: Segera Hadir.
-- **Website Bisnis Tanpa Coding** (Kelas Singkat, 2 Minggu, level Pemula, bidang Web Development): Bangun website company profile atau toko online sendiri dengan WordPress, siap online di akhir kelas. Biaya: Segera Hadir.
-- **Meta & TikTok Ads untuk UMKM** (Kelas Singkat, 2 Minggu, level Pemula, bidang Digital Marketing): Setup akun iklan, targeting, materi iklan yang menjual, dan membaca hasil kampanye untuk usaha kecil. Biaya: Segera Hadir.
-- **Workshop AI untuk Konten & Produktivitas** (Workshop, 1 Hari, level Semua Level, bidang AI): Pakai AI untuk riset, menulis konten, desain, dan otomasi pekerjaan harian, langsung dipraktikkan. Biaya: Segera Hadir.
-- **Pelatihan Instansi & Desa** (In-House, 1 - 5 Hari, level Custom, bidang Instansi & Desa): Pelatihan untuk perangkat desa, dinas, sekolah, dan perusahaan. Materi, jadwal, dan lokasi menyesuaikan. Biaya: Sesuai Kebutuhan.
-
-Daftar lengkap dan filter kelas: https://tekoala.id/pelatihan
-
-## Layanan Bisnis
+## Layanan Utama
 
 - **Pembuatan Website & Aplikasi** (Web Development): Website yang cepat, responsif, aman, dan siap SEO, dibangun sesuai proses bisnis Anda. Meliputi: Company Profile & Landing Page, Toko Online / E-Commerce, Sistem Informasi & Aplikasi Custom, Website Desa & Instansi.
 - **Iklan, Konten & SEO** (Digital Marketing): Strategi pemasaran digital berbasis data untuk menjangkau calon pelanggan dan meningkatkan penjualan. Meliputi: Meta, TikTok & Google Ads, Social Media Management, SEO & Google Business Profile, Laporan Performa Bulanan.
@@ -34,26 +15,44 @@ Daftar lengkap dan filter kelas: https://tekoala.id/pelatihan
 
 Detail layanan: https://tekoala.id/layanan
 
+## Portofolio
+
+- **Baleona: Logo HUT Mamuju Tengah** (Microsite Branding): Microsite interaktif filosofi logo HUT ke-14 Mamuju Tengah: narasi visual, palet warna, unduh logo, dan photo booth. — https://tekoala.id/proyek-baleona
+- **Tabeq.id: Kamus & AI Bahasa Mamuju** (AI & Chatbot): Chatbot AI dan kamus digital Bahasa Mamuju berbasis Kamus Umum (2018), lengkap dengan penerjemah, Aksara Lontara, dan latihan kosakata. — https://tekoala.id/proyek-tabeq
+- **TimbanganSawit.id** (SaaS Agribisnis): Platform SaaS timbangan sawit multi-unit untuk RAM, PKS & Kelompok Tani: hitung Bruto–Tara–Sortasi otomatis, slip QR 1-klik WA, dan harga TBS 22 provinsi. — https://tekoala.id/proyek-sawit-timbang
+- **PT. DCentral Teknologi Nusantara** (Company Profile & E-Gov): Website korporat dan showcase solusi E-Government SPBE, Satu Data, dan sistem enterprise lengkap dengan simulasi estimasi proyek. — https://tekoala.id/proyek-dcentraltech
+- **Journal of Computer System Engineering** (E-Journal / OJS): Portal publikasi jurnal ilmiah Open Access (OJS) dengan tema kustom, double-blind peer review, Crossref DOI, dan dwibahasa ID/EN. — https://tekoala.id/proyek-ejournal-dcentraltech
+- **Tekoala Skills** (Platform Edukasi): Platform pelatihan Data, AI & Teknologi standar SKKNI & mentor BNSP dengan 8 jalur skills, segmen B2B/B2G, dan Tekoala AI Assistant. — https://tekoala.id/proyek-skills-tekoala
+- **Smart Desa** (Sistem Informasi Desa): Dashboard sistem informasi desa untuk kependudukan, layanan surat, arsip, dan statistik desa. — https://tekoala.id/proyek-smart-desa
+- **Website Desa Tobadak** (Website & Sistem Desa): Website resmi dan sistem informasi Desa Tobadak: profil, statistik, PPID, layanan mandiri, dan peta wilayah. — https://tekoala.id/digital-desa
+- **Website Desa Palongaan** (Website & Sistem Desa): Website resmi Desa Palongaan dengan profil, statistik, APBDes, PPID, pengaduan, dan layanan mandiri. — https://tekoala.id/proyek-palongaan
+- **Kelas CPNS Online** (Platform Edukasi): Landing page dan platform belajar CPNS dengan simulasi CAT, soal SKD/SKB, dan analisis nilai. — https://tekoala.id/proyek-kelas-cpns-online
+- **IKACANGA Mamuju Tengah** (Website Organisasi): Website organisasi duta budaya Mamuju Tengah: profil, budaya, event, galeri, dan blog. — https://tekoala.id/proyek-ikacanga
+- **La Maison Café & Resto** (Website Reservasi): Website café vintage-modern dengan menu unggulan, galeri, ulasan, dan reservasi meja online. — https://tekoala.id/proyek-la-maison-cafe
+- **Jelajah Makassar** (Website Direktori): Direktori wisata dan kuliner Kota Makassar lengkap dengan event dan paket travel. — https://tekoala.id/proyek-jelajah-makassar
+- **Ayam PO Management** (Aplikasi Bisnis): Sistem manajemen purchase order ayam: dashboard omzet, status PO, pembayaran, dan laporan penjualan. — https://tekoala.id/proyek-ayam-po
+
+Semua portofolio: https://tekoala.id/portofolio
+
+## Unit Bisnis Edukasi — Tekoala Skills
+
+- Program bootcamp, sharing session, dan pelatihan in-house dikelola di https://skills.tekoala.id.
+
 ## Tim
 
 - Tanto Wibowo: Founder · Software Engineer, 7+ tahun · Software Engineer.
 - Gede Wardaya: Founder · Digital Marketing, 7+ tahun · Digital Marketer.
 - Elfrid Hasman: Founder · Data Analytics, 6+ tahun · Data Analyst.
 - Muhammad Awaluddin: Founder · AI Specialist, 8+ tahun · Product & Project Manager.
-- Kredensial tim: Trainer Bersertifikasi BNSP, Asesor Kompetensi BNSP, Profesi Insinyur, Sertifikasi Praktisi.
+- Kredensial tim: Profesi Insinyur (IPP), Sertifikasi Praktisi, Trainer Bersertifikasi BNSP, Asesor Kompetensi BNSP.
 
 ## FAQ
 
-- **Saya benar-benar pemula, apakah bisa ikut?** Bisa. Bootcamp Web Development dan Digital Marketing dirancang mulai dari dasar. Yang dibutuhkan hanya laptop, koneksi internet, dan komitmen mengikuti kelas.
-- **Kelasnya online atau offline?** Bootcamp berjalan online lewat sesi live (Zoom/Google Meet) dan rekaman. Untuk pelatihan instansi dan desa, kami bisa datang langsung ke lokasi (in-house).
-- **Apakah ada sertifikat?** Ya. Peserta yang menyelesaikan tugas dan proyek akhir akan mendapatkan sertifikat penyelesaian dari Tekoala.
-- **Bisakah pembayaran dicicil?** Bisa. Tersedia opsi pembayaran bertahap untuk bootcamp. Hubungi admin via WhatsApp untuk detail skema cicilan.
-- **Selain pelatihan, apakah Tekoala menerima jasa pembuatan website?** Ya. Kami melayani pembuatan website, aplikasi, dan jasa digital marketing untuk bisnis, UMKM, dan instansi. Lihat detailnya di halaman Layanan Bisnis.
-- **Apa saja yang perlu disiapkan sebelum ikut kelas?** Laptop (Windows/Mac/Linux), koneksi internet yang stabil, dan waktu belajar sekitar 6-8 jam per minggu untuk bootcamp.
-- **Kapan jadwal batch berikutnya dimulai?** Jadwal batch diumumkan di Instagram dan WhatsApp kami. Hubungi admin untuk info batch terdekat dan kuota yang tersisa.
-- **Kalau saya ketinggalan sesi live bagaimana?** Semua sesi direkam dan bisa ditonton ulang. Pertanyaan tetap bisa diajukan di grup diskusi kelas.
-- **Apakah ada opsi cicilan?** Ada. Bootcamp bisa dibayar bertahap. Detail skema cicilan bisa ditanyakan ke admin via WhatsApp.
-- **Bisakah membuat pelatihan khusus untuk kantor atau desa kami?** Bisa. Kami menyusun kurikulum, durasi, dan lokasi sesuai kebutuhan instansi. Lihat Corporate & Instansi Training.
+- **Layanan pengembangan apa saja yang dikerjakan Tekoala?** Kami mengerjakan pembuatan website company profile, landing page, toko online/e-commerce, sistem informasi desa dan instansi, aplikasi web custom, hingga integrasi AI & otomasi bisnis.
+- **Berapa kisaran biaya dan lama pengerjaan website?** Website company profile mulai Rp 2 juta (sekitar 1–2 minggu), toko online mulai Rp 5 juta (3–4 minggu), sedangkan sistem atau aplikasi custom disesuaikan dengan ruang lingkup fitur.
+- **Apakah klien mendapatkan akses penuh dan pelatihan pengelolaan?** Ya. Setelah proyek selesai, kami menyerahkan akses penuh domain, hosting, dan sistem beserta sesi pelatihan singkat agar tim Anda bisa mengelola konten secara mandiri.
+- **Apakah Tekoala bisa melayani klien di luar Makassar & Sulawesi?** Bisa. Kami melayani klien di seluruh Indonesia secara online, dan siap kunjungan langsung untuk area Makassar, Mamuju Tengah, maupun pelatihan in-house instansi.
+- **Di mana saya bisa melihat program kursus, bootcamp, atau sharing session Tekoala?** Seluruh program pelatihan, bootcamp, dan sharing session kini dikelola oleh unit edukasi kami di skills.tekoala.id.
 
 ## Kontak
 
@@ -64,21 +63,24 @@ Detail layanan: https://tekoala.id/layanan
 
 ## Halaman
 
-- [Tekoala Academy | Kursus Web, Digital Marketing, AI & Data](https://tekoala.id/): Kursus & bootcamp Web Development, Digital Marketing, AI & Data Analytics bersama trainer bersertifikasi BNSP. Online & in-house, plus jasa website bisnis.
-- [Program Pelatihan Web, Digital Marketing, AI & Data](https://tekoala.id/pelatihan): 8 program pelatihan: bootcamp Web Development, Digital Marketing, AI Specialist, Data Analytics, kelas singkat, workshop AI, dan pelatihan instansi & desa.
-- [Jasa Website, Digital Marketing & Corporate Training](https://tekoala.id/layanan): Jasa pembuatan website company profile mulai Rp 2 juta, toko online, aplikasi custom, digital marketing (Meta & Google Ads, SEO), dan corporate training.
-- [Kontak & Konsultasi](https://tekoala.id/kontak): Hubungi Tekoala via WhatsApp untuk daftar kelas, konsultasi jasa website & digital marketing, atau pelatihan instansi. Makassar & Mamuju Tengah.
-- [Formulir Pendaftaran Event & Kelas](https://tekoala.id/daftar): Formulir pendaftaran resmi Sharing Session, Workshop, dan Bootcamp Tekoala Academy. Pilih event gratis atau kelas berbayar.
+- [Tekoala | Jasa Website Pemerintahan, Aplikasi & Sistem Digital](https://tekoala.id/): Jasa pembuatan website pemerintahan, sistem informasi desa, aplikasi custom, dan AI automation di Sulawesi Barat (Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, Mamasa), Makassar & Indonesia.
+- [Jasa Website Pemerintahan, Bisnis & Aplikasi Custom](https://tekoala.id/layanan): Jasa pembuatan website pemerintahan, OPD, desa, company profile mulai Rp 2 juta, toko online, aplikasi custom, dan digital marketing di Sulawesi Barat (Mamuju, Mamuju Tengah, Polman, Majene, Pasangkayu, Mamasa) & Makassar.
+- [Jasa Pembuatan Website Pemerintahan & Desa Sulawesi Barat | Tekoala](https://tekoala.id/jasa-website-sulawesi-barat): Jasa pembuatan website pemerintahan, dinas/OPD, PPID, sistem informasi desa, dan bisnis di seluruh Sulawesi Barat: Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, dan Mamasa.
+- [Portofolio Tekoala: Website, SaaS, Sistem Desa & Portal Digital](https://tekoala.id/portofolio): Portofolio Tekoala: platform SaaS agribisnis, website korporat & E-Government, portal E-Journal OJS, sistem informasi desa, hingga platform edukasi.
+- [Kontak & Konsultasi](https://tekoala.id/kontak): Hubungi Tekoala via WhatsApp untuk konsultasi pembuatan website, aplikasi custom, sistem informasi desa, AI automation, atau pelatihan in-house. Makassar & Mamuju Tengah.
 - [Studi Kasus: Transformasi Digital Desa Tobadak](https://tekoala.id/digital-desa): Studi kasus Tekoala: digitalisasi administrasi dan website Desa Tobadak, Mamuju Tengah, dari persuratan digital hingga pelatihan perangkat desa.
 - [Kebijakan Privasi](https://tekoala.id/kebijakan-privasi): Kebijakan Privasi Tekoala: data apa yang kami kumpulkan, untuk apa digunakan, pihak ketiga yang terlibat, dan hak Anda sesuai UU Pelindungan Data Pribadi.
-- [Portofolio Tekoala: Website, Sistem Desa & Toko Online](https://tekoala.id/portofolio): Portofolio Tekoala: website dan sistem informasi desa, website booking, toko online, dan proyek digital lain yang pernah kami kerjakan.
 - [Ayam PO: Management Purchase Order | Portofolio Tekoala](https://tekoala.id/proyek-ayam-po): Kami membangun sistem manajemen PO dengan dashboard, data pelanggan, produk, pembayaran, dan laporan penjualan.
 - [Baleona: Logo HUT ke-14 Mamuju Tengah | Portofolio Tekoala](https://tekoala.id/proyek-baleona): Kami membuat microsite interaktif yang menjelaskan filosofi Baleona, narasi visual, palet warna, panduan penggunaan, dan menyediakan unduhan logo serta photo booth.
+- [PT. DCentral Teknologi Nusantara (dcentraltech.com) | Portofolio Tekoala](https://tekoala.id/proyek-dcentraltech): Website company profile dan showcase solusi E-Government SPBE, Satu Data, dan sistem enterprise milik PT. DCentral Teknologi Nusantara.
+- [Journal of Computer System Engineering (E-Journal OJS) | Portofolio Tekoala](https://tekoala.id/proyek-ejournal-dcentraltech): Pengembangan dan kustomisasi portal jurnal ilmiah Open Access (OJS) Journal of Computer System Engineering milik PT. Dcentral Teknologi Nusantara.
 - [Website IKACANGA Mamuju Tengah | Portofolio Tekoala](https://tekoala.id/proyek-ikacanga): Kami membangun website bernuansa budaya yang memuat profil organisasi, visi-misi, budaya, event, galeri, blog, dan kontak.
 - [Jelajah Makassar: Direktori Wisata & Kuliner | Portofolio Tekoala](https://tekoala.id/proyek-jelajah-makassar): Kami membuat direktori wisata dan kuliner Makassar dengan kategori, daftar event, dan paket perjalanan.
 - [Kelas CPNS Online: Platform Tryout & Belajar | Portofolio Tekoala](https://tekoala.id/proyek-kelas-cpns-online): Kami merancang landing page yang menjelaskan masalah peserta, menawarkan simulasi CAT real-time, soal SKD & SKB, dan analisis nilai per subtes.
 - [Website Reservasi La Maison Café & Resto | Portofolio Tekoala](https://tekoala.id/proyek-la-maison-cafe): Kami merancang website bergaya vintage-modern lengkap dengan menu unggulan, galeri, ulasan, dan form reservasi.
 - [Website Resmi Desa Palongaan | Portofolio Tekoala](https://tekoala.id/proyek-palongaan): Kami membangun website resmi desa berbasis sistem informasi desa yang memuat profil, statistik, APBDes, PPID, produk hukum, dan layanan.
-- [Sawit Timbang: Sistem Timbangan Sawit | Portofolio Tekoala](https://tekoala.id/proyek-sawit-timbang): Kami membangun sistem jembatan timbang digital yang menghitung Gross, Tare, dan Netto otomatis, lengkap dengan laporan dan hak akses.
+- [TimbanganSawit.id: Platform SaaS Timbangan Sawit Multi-Unit | Portofolio Tekoala](https://tekoala.id/proyek-sawit-timbang): Platform SaaS timbangan kelapa sawit multi-unit untuk RAM, PKS, Kelompok Tani & Holding: hitung Bruto–Tara–Sortasi otomatis, slip QR/Barcode 1-klik WhatsApp, dan pantau harga TBS 22 provinsi.
+- [Tekoala Skills (skills.tekoala.id) | Portofolio Tekoala](https://tekoala.id/proyek-skills-tekoala): Platform edukasi dan pelatihan Data, AI, Web Development & Sertifikasi BNSP standar SKKNI milik unit bisnis Tekoala Skills (skills.tekoala.id).
 - [Smart Desa: Sistem Informasi Desa | Portofolio Tekoala](https://tekoala.id/proyek-smart-desa): Kami membuat dashboard sistem informasi desa yang menyatukan kependudukan, layanan surat, info desa, dan pengaturan dalam satu aplikasi.
+- [Tabeq.id: Kamus & Chatbot AI Bahasa Mamuju | Portofolio Tekoala](https://tekoala.id/proyek-tabeq): Chatbot AI dan Kamus Digital Bahasa Mamuju berbasis Kamus Umum Bahasa Mamuju (FIB Unhas & Disparbud Kab. Mamuju 2018), lengkap dengan Aksara Lontara dan latihan kosakata.
 - [Syarat & Ketentuan](https://tekoala.id/syarat-ketentuan): Syarat & Ketentuan Tekoala: pendaftaran dan pembayaran kelas, pembatalan dan pengembalian dana, sertifikat, hak cipta materi, serta ketentuan jasa website dan digital marketing.

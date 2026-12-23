@@ -1,0 +1,91 @@
+{
+    "page_title": "Journal of Computer System Engineering (E-Journal OJS) | Portofolio Tekoala",
+    "pageKey": "portofolio",
+    "meta": {
+        "description": "Pengembangan dan kustomisasi portal jurnal ilmiah Open Access (OJS) Journal of Computer System Engineering milik PT. Dcentral Teknologi Nusantara.",
+        "path": "proyek-ejournal-dcentraltech"
+    },
+    "breadcrumb": {
+        "title": "Journal of Computer System Engineering",
+        "current": "Portofolio"
+    },
+    "caseStudy": {
+        "heroImage": "../../assets/img/portfolio/proyek/ejournal-dcentraltech.jpg",
+        "heroAlt": "Tampilan portal E-Journal Computer System Engineering PT. Dcentral Teknologi Nusantara",
+        "liveUrl": "https://ejournal.dcentraltech.com/cseng/id/index",
+        "tags": [
+            {
+                "label": "E-Journal / OJS",
+                "url": "/portofolio"
+            },
+            {
+                "label": "Portal Akademik",
+                "url": "/portofolio"
+            }
+        ],
+        "title": "Journal of Computer System Engineering (CSENG)",
+        "client": "PT. Dcentral Teknologi Nusantara",
+        "tech": [
+            "OJS (Open Journal Systems)",
+            "PHP",
+            "Bootstrap",
+            "jQuery"
+        ],
+        "scope": [
+            "Setup & konfigurasi OJS",
+            "Kustomisasi tema jurnal modern",
+            "Alur double-blind peer review & akses terbuka",
+            "Integrasi Crossref DOI, ORCID & dwibahasa (ID/EN)"
+        ],
+        "problem": {
+            "summary": "Pengelola jurnal ilmiah membutuhkan portal publikasi Open Access yang kredibel, rapi, dan memenuhi standar tata kelola jurnal (OJS) agar mudah diindeks serta nyaman digunakan penulis dan reviewer.",
+            "points": [
+                "Tampilan standar OJS sering terasa kaku dan kurang menonjolkan identitas penerbit.",
+                "Penulis membutuhkan akses cepat ke panduan, template naskah, etika publikasi, dan tombol kirim naskah.",
+                "Diperlukan dukungan proses double-blind peer review, lisensi CC BY-SA 4.0, dan dukungan dwibahasa (Indonesia & Inggris)."
+            ]
+        },
+        "solution": {
+            "summary": "Kami membangun dan mengkustomisasi portal OJS Journal of Computer System Engineering dengan antarmuka bersih, navigasi terstruktur, dan kelengkapan informasi editorial.",
+            "points": [
+                "Header & hero jurnal modern lengkap dengan ringkasan Akses Terbuka (CC BY-SA 4.0), Double-blind peer review, dan identitas penerbit.",
+                "Navigasi sidebar lengkap: Fokus & Ruang Lingkup, Dewan Redaksi, Mitra Bestari, Etika Publikasi, Plagiarisme, hingga Pengindeksan.",
+                "Bagian Alat Pendukung Penulis (Turnitin, Mendeley, Grammarly, QuillBot, iThenticate) serta tautan unduh template naskah resmi.",
+                "Dukungan antarmuka dwibahasa (Indonesia & English) serta standar metadata Crossref DOI dan ORCID."
+            ]
+        },
+        "results": {
+            "summary": "Penerbit memiliki portal E-Journal yang siap menerima naskah ilmiah dengan tampilan profesional dan alur editorial terstandar.",
+            "points": [
+                "Penulis dapat mendaftar, mengunduh template, dan mengirim naskah dalam satu portal terpadu.",
+                "Informasi kebijakan, lisensi, dan etika publikasi tersaji transparan untuk mendukung akreditasi & pengindeksan.",
+                "Tampilan responsif dan konsisten dengan identitas visual PT. Dcentral Teknologi Nusantara."
+            ]
+        },
+        "gallery": [
+            {
+                "image": "../../assets/img/portfolio/proyek/ejournal-dcentraltech-full.jpg",
+                "alt": "Tampilan lengkap Journal of Computer System Engineering"
+            }
+        ],
+        "lists": [
+            {
+                "title": "Fitur Utama Portal",
+                "items": [
+                    "Sistem pengajuan & manajemen naskah OJS.",
+                    "Alur Double-blind peer review.",
+                    "Kebijakan Open Access (CC BY-SA 4.0).",
+                    "Integrasi metadata Crossref DOI & ORCID.",
+                    "Alat pendukung penulis & unduh template naskah.",
+                    "Dukungan dwibahasa (Indonesia & Inggris)."
+                ]
+            }
+        ]
+    },
+    "cta": {
+        "subTitle": "Konsultasi Gratis",
+        "title": "Butuh Portal E-Journal atau Sistem Akademik?",
+        "description": "Ceritakan kebutuhan jurnal atau instansi Anda, kami bantu dari setup hingga kustomisasi tampilan.",
+        "button": "Minta Penawaran"
+    }
+}

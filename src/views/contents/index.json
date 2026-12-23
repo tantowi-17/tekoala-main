@@ -1,138 +1,201 @@
 {
-    "page_title": "Belajar Skill Digital & Jasa Website",
+    "page_title": "Jasa Pembuatan Website, Aplikasi & Sistem Digital",
     "pageKey": "index",
     "meta": {
-        "description": "Kursus & bootcamp Web Development, Digital Marketing, AI & Data Analytics bersama trainer bersertifikasi BNSP. Online & in-house, plus jasa website bisnis.",
+        "description": "Jasa pembuatan website pemerintahan, sistem informasi desa, aplikasi custom, dan AI automation di Sulawesi Barat (Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, Mamasa), Makassar & Indonesia.",
         "path": "",
-        "title": "Tekoala Academy | Kursus Web, Digital Marketing, AI & Data"
+        "title": "Tekoala | Jasa Website Pemerintahan, Aplikasi & Sistem Digital"
     },
     "banner": {
         "bgShape1": "../../assets/img/shape/3.jpg",
         "bgShape2": "../../assets/img/shape/4.jpg",
         "heading": {
-            "left": "Belajar",
+            "left": "Build",
             "right": "Digital"
         },
         "illustration": "../../assets/img/illustration/1.png",
-        "label": "Tekoala Academy",
-        "description": "<p>Kuasai web development, digital marketing, AI, dan data analytics bareng mentor praktisi dan trainer bersertifikasi BNSP, lewat kurikulum berbasis proyek nyata. Untuk bisnis, kami juga siap membangun website dan menjalankan strategi digital marketing yang terukur.</p>",
+        "label": "Tekoala Dev Studio",
+        "description": "<p>Kami merancang dan membangun website profesional, sistem informasi, aplikasi bisnis custom, hingga digitalisasi desa dan instansi. Dikerjakan langsung oleh tim software engineer praktisi dengan arsitektur modern, cepat, dan siap berkembang.</p>",
         "buttons": [
             {
-                "label": "Lihat Program",
-                "url": "/pelatihan#program",
-                "event": "cta_program"
+                "label": "Lihat Portofolio",
+                "url": "/portofolio",
+                "event": "cta_portfolio"
             },
             {
-                "label": "Layanan Bisnis",
-                "url": "/layanan",
+                "label": "Konsultasi Proyek",
+                "url": "/kontak",
                 "event": "cta_layanan"
             }
         ],
-        "h1": "Tekoala Academy: kursus dan bootcamp Web Development, Digital Marketing, AI, dan Data Analytics, serta jasa pembuatan website"
+        "card": {
+            "badge": "Partner Digital & Engineering",
+            "title": "Dibangun oleh Tim Engineer & Praktisi Aktif",
+            "description": "Website bisnis, sistem informasi desa, aplikasi custom, hingga integrasi AI untuk pertumbuhan bisnis Anda.",
+            "cta": "Diskusi Proyek Gratis",
+            "url": "/kontak"
+        },
+        "h1": "Tekoala: jasa pembuatan website, aplikasi web custom, sistem informasi desa, AI automation, dan solusi digital bisnis di Indonesia"
     },
     "runningSection": [
         {
-            "title": "AISpecialist"
-        },
-        {
-            "title": "DataAnalytics"
-        },
-        {
             "title": "WebDevelopment"
+        },
+        {
+            "title": "CustomSystem"
+        },
+        {
+            "title": "DigitalDesa"
+        },
+        {
+            "title": "ECommerce"
+        },
+        {
+            "title": "AIAutomation"
+        },
+        {
+            "title": "UIUXDesign"
         },
         {
             "title": "DigitalMarketing"
         },
         {
-            "title": "Bootcamp"
-        },
-        {
-            "title": "SEO"
-        },
-        {
-            "title": "MetaAds"
-        },
-        {
-            "title": "Automation"
-        },
-        {
-            "title": "CorporateTraining"
+            "title": "TekoalaSkills"
         }
     ],
+    "services": {
+        "id": "layanan",
+        "subTitle": "Layanan Utama",
+        "title": "Solusi Teknologi untuk Bisnis & Instansi",
+        "items": [
+            {
+                "url": "/layanan#layanan",
+                "icon": "../../assets/img/icon/17.png",
+                "label": "Web & App Development",
+                "title": "Pembuatan Website & Aplikasi Custom",
+                "description": "Website company profile, toko online, hingga sistem manajemen bisnis yang cepat, aman, responsif, dan SEO-friendly.",
+                "list": [
+                    "Company Profile & Landing Page",
+                    "Toko Online & Sistem Booking",
+                    "Aplikasi Bisnis & Dashboard Custom"
+                ],
+                "image": "../../assets/img/illustration/2.png"
+            },
+            {
+                "url": "/jasa-website-sulawesi-barat",
+                "icon": "../../assets/img/icon/19.png",
+                "label": "Gov & Village Tech",
+                "title": "Website Pemerintahan, OPD & Sistem Desa",
+                "description": "Digitalisasi pelayanan publik, portal dinas/OPD, PPID, persuratan otomatis, hingga website desa di seluruh Sulawesi Barat (Mamuju, Mamuju Tengah, Polman, Majene, Pasangkayu, Mamasa) & Indonesia.",
+                "list": [
+                    "Website Resmi Pemda, OPD & Desa",
+                    "Persuratan Digital, PPID & Layanan Mandiri",
+                    "Pendampingan & Pelatihan Operator"
+                ],
+                "image": "../../assets/img/illustration/4.png"
+            },
+            {
+                "url": "/layanan#layanan",
+                "icon": "../../assets/img/icon/18.png",
+                "label": "Growth & Automation",
+                "title": "Digital Marketing & AI Automation",
+                "description": "Optimasi kehadiran digital bisnis lewat iklan terukur, SEO, serta otomasi workflow dan chatbot AI untuk layanan pelanggan.",
+                "list": [
+                    "Meta, TikTok & Google Ads",
+                    "SEO & Optimasi Konversi Website",
+                    "Chatbot WhatsApp & Otomasi AI"
+                ],
+                "image": "../../assets/img/illustration/3.png"
+            }
+        ]
+    },
+    "featuredPortfolio": {
+        "id": "portofolio",
+        "bg": "bg-gray",
+        "subTitle": "Portofolio Pilihan",
+        "title": "Karya yang Sudah Kami Bangun",
+        "moreUrl": "/portofolio",
+        "moreLabel": "Lihat Semua Portofolio",
+        "items": [
+            {
+                "image": "../../assets/img/portfolio/proyek/tabeq.jpg",
+                "category": "AI & Chatbot",
+                "filter": "aplikasi",
+                "title": "Tabeq.id: Kamus & AI Bahasa Mamuju",
+                "description": "Chatbot AI dan kamus digital Bahasa Mamuju berbasis Kamus Umum (2018), lengkap dengan penerjemah, Aksara Lontara, dan latihan kosakata.",
+                "tech": ["AI / LLM", "Web App", "Tailwind CSS", "Aksara Lontara"],
+                "url": "/proyek-tabeq"
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/sawit-timbang.jpg",
+                "category": "SaaS Agribisnis",
+                "filter": "aplikasi",
+                "title": "TimbanganSawit.id",
+                "description": "Platform SaaS timbangan sawit multi-unit untuk RAM, PKS & Kelompok Tani: Bruto–Tara–Sortasi otomatis, slip QR 1-klik WA, dan harga TBS 22 provinsi.",
+                "tech": ["Web SaaS", "Bootstrap", "WhatsApp Integration", "QR / Barcode"],
+                "url": "/proyek-sawit-timbang"
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/dcentraltech.jpg",
+                "category": "Company Profile & E-Gov",
+                "filter": "website",
+                "title": "PT. DCentral Teknologi Nusantara",
+                "description": "Website korporat dan showcase solusi E-Government SPBE, Satu Data, dan sistem enterprise lengkap dengan simulasi estimasi proyek.",
+                "tech": ["Laravel", "React", "Tailwind CSS"],
+                "url": "/proyek-dcentraltech"
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/digital-desa.jpg",
+                "category": "Website & Sistem Desa",
+                "filter": "sistem-desa",
+                "title": "Website Desa Tobadak",
+                "description": "Website resmi dan sistem informasi Desa Tobadak: profil, statistik, PPID, layanan mandiri, dan peta wilayah.",
+                "tech": ["PHP", "jQuery", "Alpine.js", "Leaflet", "AOS"],
+                "url": "/digital-desa"
+            }
+        ]
+    },
     "features": {
-        "subTitle": "Kenapa Belajar di Tekoala",
-        "title": "Belajar yang Langsung Bisa Dipakai",
+        "subTitle": "Kenapa Memilih Tekoala",
+        "title": "Standar Engineering untuk Setiap Proyek",
         "items": [
             {
                 "imgRegular": "../../assets/img/icon/1.png",
                 "imgLight": "../../assets/img/icon/23.png",
-                "title": "Mentor Praktisi",
-                "description": "Diajar trainer bersertifikasi BNSP dan praktisi yang sehari-hari mengerjakan proyek klien, bukan sekadar teori."
+                "title": "Tim Praktisi Berpengalaman",
+                "description": "Dikerjakan langsung oleh software engineer, product manager, dan praktisi digital yang terbiasa menangani proyek enterprise maupun instansi."
             },
             {
                 "imgRegular": "../../assets/img/icon/2.png",
                 "imgLight": "../../assets/img/icon/24.png",
-                "title": "Proyek Nyata",
-                "description": "Setiap kelas diakhiri studi kasus nyata: website UMKM, kampanye iklan, hingga sistem digital desa."
+                "title": "Cepat, Rapi & Siap SEO",
+                "description": "Kode bersih, tampilan responsif di semua perangkat, dan struktur ramah mesin pencari agar bisnis Anda mudah ditemukan."
             },
             {
                 "imgRegular": "../../assets/img/icon/3.png",
                 "imgLight": "../../assets/img/icon/25.png",
-                "title": "Sertifikat & Portofolio",
-                "description": "Dapatkan sertifikat penyelesaian dan portofolio yang siap ditunjukkan ke calon klien atau perusahaan."
+                "title": "Sesuai Alur Bisnis Anda",
+                "description": "Tidak sekadar template. Setiap sistem dan antarmuka dirancang mengikuti proses kerja nyata tim atau instansi Anda."
             },
             {
                 "imgRegular": "../../assets/img/icon/4.png",
                 "imgLight": "../../assets/img/icon/26.png",
-                "title": "Komunitas & Mentoring",
-                "description": "Grup diskusi alumni, sesi tanya jawab, dan pendampingan setelah kelas selesai agar tetap berkembang."
-            }
-        ]
-    },
-    "programs": {
-        "id": "program",
-        "subTitle": "Program Unggulan",
-        "title": "Pilih Jalur Belajarmu",
-        "moreUrl": "/pelatihan",
-        "moreLabel": "Lihat Semua Program",
-        "show": [
-            {
-                "title": "Bootcamp AI Specialist",
-                "featured": true,
-                "highlight": "Program Unggulan"
-            },
-            {
-                "title": "Bootcamp Data Analytics",
-                "featured": true,
-                "highlight": "Program Unggulan"
-            },
-            {
-                "title": "Bootcamp Web Development"
-            },
-            {
-                "title": "Bootcamp Digital Marketing"
-            },
-            {
-                "title": "Pelatihan Instansi & Desa"
+                "title": "Pendampingan Pasca-Launch",
+                "description": "Serah terima lengkap beserta pelatihan pengelolaan sistem dan dukungan teknis setelah website atau aplikasi berjalan."
             }
         ]
     },
     "about": {
-        "label": "Tentang Kami",
-        "title": "Tempat belajar sekaligus partner digital Anda",
-        "description": "Tekoala lahir dari tim developer dan digital marketer yang sudah mengerjakan beragam proyek, mulai dari website bisnis, sistem booking, hingga digitalisasi desa. Pengalaman lapangan itulah yang kami bawa ke dalam kelas, supaya peserta belajar hal yang benar-benar dipakai di dunia kerja.",
+        "label": "Tentang Tekoala",
+        "title": "Partner pengembangan teknologi yang tumbuh bersama bisnis Anda",
+        "description": "Tekoala berawal dari tim software engineer dan praktisi digital di Makassar & Mamuju Tengah yang membangun berbagai solusi nyata—mulai dari website bisnis, aplikasi operasional, hingga digitalisasi desa. Pengalaman langsung di lapangan tersebut juga kami bagikan kembali ke masyarakat melalui unit edukasi kami, Tekoala Skills (skills.tekoala.id).",
         "button": {
             "label": "Lihat Portofolio",
-            "url": "/digital-desa"
+            "url": "/portofolio"
         }
     },
     "funFact": {
         "items": [
-            {
-                "value": "500",
-                "operator": "+",
-                "label": "Peserta Terlatih"
-            },
             {
                 "value": "30",
                 "operator": "+",
@@ -144,134 +207,109 @@
                 "label": "Instansi & Desa Mitra"
             },
             {
-                "value": "98",
-                "operator": "%",
-                "label": "Peserta Puas"
-            }
-        ]
-    },
-    "services": {
-        "subTitle": "Layanan untuk Bisnis",
-        "title": "Butuh Hasil, Bukan Hanya Ilmu?",
-        "items": [
-            {
-                "url": "/layanan#layanan",
-                "icon": "../../assets/img/icon/17.png",
-                "label": "Web Development",
-                "title": "Pembuatan Website & Aplikasi",
-                "description": "Company profile, toko online, hingga sistem custom yang cepat, responsif, dan SEO-friendly.",
-                "list": [
-                    "Company Profile & Landing Page",
-                    "Toko Online / E-Commerce",
-                    "Sistem & Aplikasi Custom"
-                ],
-                "image": "../../assets/img/illustration/2.png"
+                "value": "7",
+                "operator": "+",
+                "label": "Tahun Pengalaman Tim"
             },
             {
-                "url": "/layanan#layanan",
-                "icon": "../../assets/img/icon/18.png",
-                "label": "Digital Marketing",
-                "title": "Iklan, Konten & SEO",
-                "description": "Strategi digital marketing terukur untuk menjangkau pelanggan yang tepat dan meningkatkan penjualan.",
-                "list": [
-                    "Meta & Google Ads",
-                    "Social Media Management",
-                    "SEO & Optimasi Konversi"
-                ],
-                "image": "../../assets/img/illustration/3.png"
-            },
-            {
-                "url": "/layanan#corporate",
-                "icon": "../../assets/img/icon/19.png",
-                "label": "Corporate Training",
-                "title": "Pelatihan untuk Tim Anda",
-                "description": "Program pelatihan in-house yang disusun sesuai kebutuhan instansi, desa, atau perusahaan Anda.",
-                "list": [
-                    "Kurikulum Custom",
-                    "Praktik Langsung",
-                    "Laporan Evaluasi Peserta"
-                ],
-                "image": "../../assets/img/illustration/4.png"
+                "value": "500",
+                "operator": "+",
+                "label": "Alumni Tekoala Skills"
             }
         ]
     },
     "process": {
         "bg": "bg-gray",
-        "subTitle": "Alur Belajar",
-        "title": "Mulai Belajar dalam 4 Langkah",
+        "subTitle": "Proses Kerja",
+        "title": "Dari Ide Sampai Online dalam 4 Langkah",
         "items": [
             {
                 "imgRegular": "../../assets/img/icon/5.png",
                 "imgLight": "../../assets/img/icon/27.png",
-                "title": "Konsultasi",
-                "description": "Ceritakan tujuanmu via WhatsApp, kami bantu pilih program yang paling sesuai."
+                "title": "Konsultasi & Analisis",
+                "description": "Diskusi kebutuhan, masalah operasional, target pengguna, dan estimasi anggaran. Gratis tanpa komitmen."
             },
             {
                 "imgRegular": "../../assets/img/icon/6.png",
                 "imgLight": "../../assets/img/icon/28.png",
-                "title": "Daftar Kelas",
-                "description": "Amankan kursi di batch terdekat. Tersedia harga early bird dan opsi cicilan."
+                "title": "Perencanaan & Arsitektur",
+                "description": "Penyusunan ruang lingkup, struktur fitur, wireframe/desain antarmuka, serta timeline pengerjaan."
             },
             {
                 "imgRegular": "../../assets/img/icon/7.png",
                 "imgLight": "../../assets/img/icon/29.png",
-                "title": "Belajar & Praktik",
-                "description": "Ikuti sesi live bersama mentor, kerjakan tugas, dan dapatkan review personal."
+                "title": "Development & Uji Coba",
+                "description": "Pengembangan aplikasi dengan pembaruan progres rutin, pengujian fungsi, keamanan, dan revisi bersama Anda."
             },
             {
                 "imgRegular": "../../assets/img/icon/8.png",
                 "imgLight": "../../assets/img/icon/30.png",
-                "title": "Proyek Akhir",
-                "description": "Selesaikan proyek nyata, presentasikan, lalu dapatkan sertifikat dan portofolio."
+                "title": "Launching & Pendampingan",
+                "description": "Deploy ke server produksi, serah terima akses penuh, serta pelatihan tim agar siap mengelola mandiri."
             }
         ]
     },
+    "skillsUnit": {
+        "id": "tekoala-skills",
+        "subTitle": "Unit Bisnis Edukasi · skills.tekoala.id",
+        "image": "../../assets/img/kegiatan/kegiatan-mentoring.jpg",
+        "url": "https://skills.tekoala.id",
+        "external": true,
+        "title": "Tekoala Skills: Belajar Skill Digital Langsung dari Praktisi",
+        "description": "Selain mengembangkan software dan website untuk klien, Tekoala mengoperasikan unit edukasi Tekoala Skills di skills.tekoala.id. Kurikulumnya diambil langsung dari standar kerja industri dan proyek nyata kami—mulai dari bootcamp intensif, sharing session komunitas, hingga pelatihan in-house untuk instansi dan desa.",
+        "list": [
+            "Bootcamp Web Development, AI Specialist, Data Analytics & Digital Marketing",
+            "Sharing Session Rutin & Workshop Praktik Langsung",
+            "Pelatihan In-House untuk Perusahaan, Instansi & Perangkat Desa",
+            "Dibimbing Praktisi Aktif & Trainer Bersertifikasi BNSP"
+        ],
+        "buttonLabel": "Kunjungi skills.tekoala.id"
+    },
     "testimonial": {
-        "title": "Testimoni",
+        "title": "Testimoni Klien & Mitra",
         "types": [
             "klien",
             "alumni"
         ]
     },
     "team": {
-        "subTitle": "Mentor & Tim",
-        "title": "Mentor & Tim Inti",
-        "description": "Praktisi aktif di bidang software engineering, digital marketing, data analytics, dan AI yang sehari-hari mengerjakan proyek klien.",
-        "_catatan": "Isi experience (mis. '8+ tahun · Software Engineer'), bio (1-2 kalimat), tags (2-3 keahlian), program (label + url kelas yang diajar), dan social (URL lengkap). Kolom kosong otomatis disembunyikan. stats: isi hanya dengan angka yang benar, contoh { \"value\": \"30+\", \"label\": \"Tahun pengalaman gabungan\" }.",
+        "subTitle": "Tim Inti",
+        "title": "Engineer & Praktisi di Balik Tekoala",
+        "description": "Tim inti yang memimpin arsitektur sistem, pengembangan aplikasi, strategi digital, hingga pelatihan di Tekoala dan Tekoala Skills.",
         "stats": [
             {
-                "value": "5+",
-                "label": "Tahun pengalaman mentor"
-            },
-            {
-                "value": "6+",
-                "label": "Program pelatihan"
-            },
-            {
                 "value": "7+",
-                "label": "Proyek klien"
+                "label": "Tahun pengalaman rata-rata"
+            },
+            {
+                "value": "30+",
+                "label": "Proyek web & sistem"
+            },
+            {
+                "value": "15+",
+                "label": "Instansi & desa mitra"
             }
         ],
         "certifications": [
             {
-                "icon": "fas fa-chalkboard-teacher",
-                "title": "Trainer Bersertifikasi BNSP",
-                "label": "Sertifikasi BNSP"
-            },
-            {
-                "icon": "fas fa-clipboard-check",
-                "title": "Asesor Kompetensi BNSP",
-                "label": "Sertifikasi BNSP"
-            },
-            {
                 "icon": "fas fa-drafting-compass",
-                "title": "Profesi Insinyur",
+                "title": "Profesi Insinyur (IPP)",
                 "label": "Gelar Profesi"
             },
             {
                 "icon": "fas fa-award",
                 "title": "Sertifikasi Praktisi",
                 "label": "Sertifikasi Industri"
+            },
+            {
+                "icon": "fas fa-chalkboard-teacher",
+                "title": "Trainer Bersertifikasi BNSP",
+                "label": "Tekoala Skills"
+            },
+            {
+                "icon": "fas fa-clipboard-check",
+                "title": "Asesor Kompetensi BNSP",
+                "label": "Tekoala Skills"
             }
         ],
         "items": [
@@ -283,8 +321,10 @@
                 "bio": "Insinyur profesional (IPP) yang aktif bekerja sebagai software engineer di Singapura sejak 2019, menangani platform web enterprise untuk klien internasional. Pernah menjabat CTO di salah satu startup di Makassar.",
                 "tags": ["Next.js & React", "Laravel", "AI Engineer"],
                 "program": {
-                    "label": "Bootcamp Web Development",
-                    "url": "/pelatihan?bidang=web-development#program"
+                    "label": "Tekoala Skills — Web & AI",
+                    "url": "https://skills.tekoala.id",
+                    "external": true,
+                    "cta": "Tekoala Skills"
                 },
                 "social": {
                     "linkedin": "",
@@ -299,8 +339,10 @@
                 "bio": "Trainer & Asesor BNSP, CEO LPK Mentorbox Indonesia. Berpengalaman membangun website dan menjalankan kampanye iklan digital untuk berbagai bisnis.",
                 "tags": ["Digital Advertising", "Social Media", "WordPress"],
                 "program": {
-                    "label": "Bootcamp Digital Marketing",
-                    "url": "/pelatihan?bidang=digital-marketing#program"
+                    "label": "Tekoala Skills — Digital Marketing",
+                    "url": "https://skills.tekoala.id",
+                    "external": true,
+                    "cta": "Tekoala Skills"
                 },
                 "social": {
                     "linkedin": "",
@@ -315,8 +357,10 @@
                 "bio": "Data analyst di Telkomsel dan instruktur Power BI bersertifikasi BNSP. Mengelola kanal YouTube DataCraft by El (~5K subscriber).",
                 "tags": ["Power BI", "Excel & SQL", "Looker Studio"],
                 "program": {
-                    "label": "Bootcamp Data Analytics",
-                    "url": "/pelatihan?bidang=data#program"
+                    "label": "Tekoala Skills — Data Analytics",
+                    "url": "https://skills.tekoala.id",
+                    "external": true,
+                    "cta": "Tekoala Skills"
                 },
                 "social": {
                     "linkedin": "",
@@ -331,8 +375,10 @@
                 "bio": "Project Manager di Smart Inovasi sejak 2020 dan co-founder Walldev. Membangun produk dan sistem digital, termasuk sistem untuk Fakultas Kedokteran Universitas Hasanuddin.",
                 "tags": ["AI untuk Bisnis", "Product Management", "Scrum"],
                 "program": {
-                    "label": "Bootcamp AI Specialist",
-                    "url": "/pelatihan?bidang=ai#program"
+                    "label": "Tekoala Skills — AI Specialist",
+                    "url": "https://skills.tekoala.id",
+                    "external": true,
+                    "cta": "Tekoala Skills"
                 },
                 "social": {
                     "linkedin": "",
@@ -340,34 +386,40 @@
                 }
             }
         ],
-        "id": "mentor"
+        "id": "tim"
     },
     "gallery": {
         "items": [
             {
-                "image": "../../assets/img/team/team12.jpg",
-                "title": "Pelatihan Bersama",
-                "titleBold": "Perangkat Desa",
-                "category": "Pelatihan"
-            },
-            {
-                "image": "../../assets/img/team/team13.jpg",
-                "title": "Sesi Tanya Jawab",
-                "titleBold": "Smart Desa",
-                "category": "Workshop",
+                "image": "../../assets/img/kegiatan/kegiatan-mentoring.jpg",
+                "title": "Pendampingan Praktik",
+                "titleBold": "Tekoala Skills",
+                "category": "Mentoring",
                 "out": true
             },
             {
-                "image": "../../assets/img/team/team14.jpg",
-                "title": "Presentasi",
-                "titleBold": "Smart Desa",
+                "image": "../../assets/img/kegiatan/kegiatan-data.jpg",
+                "title": "Sesi Materi",
+                "titleBold": "Data Analytics",
                 "category": "Pelatihan"
             },
             {
-                "image": "../../assets/img/team/team15.jpg",
-                "title": "Sambutan",
-                "titleBold": "Kepala Desa",
-                "category": "Kegiatan"
+                "image": "../../assets/img/kegiatan/kegiatan-seminar.jpg",
+                "title": "Seminar & Workshop",
+                "titleBold": "Talenta Digital",
+                "category": "Komunitas"
+            },
+            {
+                "image": "../../assets/img/kegiatan/kegiatan-genbi.jpg",
+                "title": "Pelatihan Bersama",
+                "titleBold": "GenBI & Kampus",
+                "category": "Kolaborasi"
+            },
+            {
+                "image": "../../assets/img/team/team12.jpg",
+                "title": "Implementasi",
+                "titleBold": "Smart Desa",
+                "category": "Mitra Desa"
             }
         ]
     },
@@ -376,31 +428,31 @@
         "title": "Pertanyaan yang Sering Diajukan",
         "items": [
             {
-                "q": "Saya benar-benar pemula, apakah bisa ikut?",
-                "a": "Bisa. Bootcamp Web Development dan Digital Marketing dirancang mulai dari dasar. Yang dibutuhkan hanya laptop, koneksi internet, dan komitmen mengikuti kelas."
+                "q": "Layanan pengembangan apa saja yang dikerjakan Tekoala?",
+                "a": "Kami mengerjakan pembuatan website company profile, landing page, toko online/e-commerce, sistem informasi desa dan instansi, aplikasi web custom, hingga integrasi AI & otomasi bisnis."
             },
             {
-                "q": "Kelasnya online atau offline?",
-                "a": "Bootcamp berjalan online lewat sesi live (Zoom/Google Meet) dan rekaman. Untuk pelatihan instansi dan desa, kami bisa datang langsung ke lokasi (in-house)."
+                "q": "Berapa kisaran biaya dan lama pengerjaan website?",
+                "a": "Website company profile mulai Rp 2 juta (sekitar 1–2 minggu), toko online mulai Rp 5 juta (3–4 minggu), sedangkan sistem atau aplikasi custom disesuaikan dengan ruang lingkup fitur."
             },
             {
-                "q": "Apakah ada sertifikat?",
-                "a": "Ya. Peserta yang menyelesaikan tugas dan proyek akhir akan mendapatkan sertifikat penyelesaian dari Tekoala."
+                "q": "Apakah klien mendapatkan akses penuh dan pelatihan pengelolaan?",
+                "a": "Ya. Setelah proyek selesai, kami menyerahkan akses penuh domain, hosting, dan sistem beserta sesi pelatihan singkat agar tim Anda bisa mengelola konten secara mandiri."
             },
             {
-                "q": "Bisakah pembayaran dicicil?",
-                "a": "Bisa. Tersedia opsi pembayaran bertahap untuk bootcamp. Hubungi admin via WhatsApp untuk detail skema cicilan."
+                "q": "Apakah Tekoala bisa melayani klien di luar Makassar & Sulawesi?",
+                "a": "Bisa. Kami melayani klien di seluruh Indonesia secara online, dan siap kunjungan langsung untuk area Makassar, Mamuju Tengah, maupun pelatihan in-house instansi."
             },
             {
-                "q": "Selain pelatihan, apakah Tekoala menerima jasa pembuatan website?",
-                "a": "Ya. Kami melayani pembuatan website, aplikasi, dan jasa digital marketing untuk bisnis, UMKM, dan instansi. Lihat detailnya di halaman <a href=\"/layanan\">Layanan Bisnis</a>."
+                "q": "Di mana saya bisa melihat program kursus, bootcamp, atau sharing session Tekoala?",
+                "a": "Seluruh program pelatihan, bootcamp, dan sharing session kini dikelola oleh unit edukasi kami di <a href=\"https://skills.tekoala.id\" target=\"_blank\" rel=\"noopener\">skills.tekoala.id</a>."
             }
         ]
     },
     "cta": {
-        "subTitle": "Siap Mulai?",
-        "title": "Konsultasi Gratis Sekarang",
-        "description": "Bingung mulai dari mana? Ceritakan tujuan Anda, tim kami bantu rekomendasikan program atau solusi yang paling pas.",
-        "button": "Chat via WhatsApp"
+        "subTitle": "Punya Proyek Digital?",
+        "title": "Diskusikan Kebutuhan Anda Sekarang",
+        "description": "Ceritakan ide website, aplikasi, atau digitalisasi instansi Anda. Kami bantu susun rekomendasi solusi dan estimasi biayanya — gratis.",
+        "button": "Konsultasi via WhatsApp"
     }
 }

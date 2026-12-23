@@ -1,0 +1,37 @@
+<!-- Start Service Areas (Cakupan Wilayah)
+============================================= -->
+<div class="service-areas-section default-padding{{#if this.bg}} {{this.bg}}{{/if}}"{{#if this.id}} id="{{this.id}}"{{/if}}>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 offset-lg-2">
+                <div class="site-heading text-center">
+                    <h4 class="sub-title">{{this.subTitle}}</h4>
+                    <h2 class="title split-text">{{this.title}}</h2>
+                    {{#if this.description}}<p class="mt-15">{{this.description}}</p>{{/if}}
+                </div>
+            </div>
+        </div>
+        <div class="service-areas-grid">
+            {{#each this.items}}
+            <article class="service-area-card">
+                <div class="service-area-head">
+                    <span class="service-area-icon"><i class="fas fa-map-marker-alt"></i></span>
+                    <div>
+                        <span class="service-area-tag">{{this.tag}}</span>
+                        <h3>{{this.name}}</h3>
+                    </div>
+                </div>
+                <p>{{this.description}}</p>
+                {{#if this.highlights.length}}
+                <ul class="service-area-list">
+                    {{#each this.highlights}}
+                    <li><i class="fas fa-check"></i> {{this}}</li>
+                    {{/each}}
+                </ul>
+                {{/if}}
+            </article>
+            {{/each}}
+        </div>
+    </div>
+</div>
+<!-- End Service Areas -->

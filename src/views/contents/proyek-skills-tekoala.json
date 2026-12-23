@@ -1,0 +1,101 @@
+{
+    "page_title": "Tekoala Skills (skills.tekoala.id) | Portofolio Tekoala",
+    "pageKey": "portofolio",
+    "meta": {
+        "description": "Platform edukasi dan pelatihan Data, AI, Web Development & Sertifikasi BNSP standar SKKNI milik unit bisnis Tekoala Skills (skills.tekoala.id).",
+        "path": "proyek-skills-tekoala"
+    },
+    "breadcrumb": {
+        "title": "Tekoala Skills",
+        "current": "Portofolio"
+    },
+    "caseStudy": {
+        "heroImage": "../../assets/img/portfolio/proyek/skills-tekoala.jpg",
+        "heroAlt": "Tampilan platform Tekoala Skills (skills.tekoala.id)",
+        "liveUrl": "https://skills.tekoala.id/",
+        "tags": [
+            {
+                "label": "Platform Edukasi",
+                "url": "/portofolio"
+            },
+            {
+                "label": "Unit Bisnis Tekoala",
+                "url": "/portofolio"
+            }
+        ],
+        "title": "Tekoala Skills: Platform Pelatihan Data, AI & Teknologi",
+        "client": "Tekoala (Unit Bisnis Edukasi)",
+        "tech": [
+            "Laravel",
+            "React",
+            "AI Agentic Assistant"
+        ],
+        "scope": [
+            "Arsitektur & pengembangan platform web",
+            "Katalog 8 jalur pelatihan & segmen B2B/B2G",
+            "Integrasi Tekoala AI Agentic Assistant",
+            "Optimasi SEO & konversi konsultasi"
+        ],
+        "problem": {
+            "summary": "Seiring berkembangnya lini pelatihan Tekoala, dibutuhkan platform khusus yang terpisah dari website software house agar program bootcamp, pelatihan corporate, dan kolaborasi instansi/kampus terkelola lebih fokus.",
+            "points": [
+                "Program pelatihan memiliki banyak segmen berbeda: individu, perusahaan/UMKM (B2B), instansi pemerintah (B2G), hingga kampus.",
+                "Calon peserta dan instansi perlu langsung memahami standar kurikulum (SKKNI & mentor BNSP) dan 8 jalur skills yang tersedia.",
+                "Diperlukan asisten konsultasi cepat agar pengunjung mudah menemukan program yang sesuai."
+            ]
+        },
+        "solution": {
+            "summary": "Kami membangun platform khusus skills.tekoala.id yang menampilkan 8 jalur pelatihan berbasis proyek nyata, segmen layanan B2B/B2G, serta asisten AI terintegrasi.",
+            "points": [
+                "Struktur halaman yang jelas: Beranda, Katalog Pelatihan (8 jalur skills), Corporate Training, Tentang, dan Kontak.",
+                "Segmentasi program khusus untuk B2B (Perusahaan & UMKM), B2G (Instansi Pemerintah), Kampus, dan Individu.",
+                "Penonjolan kredensial mentor bersertifikasi BNSP, standar SKKNI, dan jejaring kolaborasi instansi.",
+                "Integrasi Tekoala AI Agentic Assistant untuk membantu pengunjung berkonsultasi secara instan."
+            ]
+        },
+        "results": {
+            "summary": "Unit edukasi Tekoala kini memiliki rumah digital tersendiri yang fokus, profesional, dan memudahkan pendaftaran maupun kerja sama pelatihan instansi.",
+            "points": [
+                "Pemisahan brand yang rapi antara tekoala.id (pengembangan web/software) dan skills.tekoala.id (edukasi).",
+                "Pengunjung dari berbagai segmen (individu, korporasi, pemerintah) langsung diarahkan ke alur konsultasi yang relevan.",
+                "Siap diskalakan untuk pendaftaran batch, event sharing session, dan program sertifikasi."
+            ]
+        },
+        "gallery": [
+            {
+                "image": "../../assets/img/portfolio/proyek/skills-tekoala-full.jpg",
+                "alt": "Tampilan lengkap platform Tekoala Skills"
+            },
+            {
+                "image": "../../assets/img/kegiatan/kegiatan-mentoring.jpg",
+                "alt": "Pendampingan praktik langsung peserta Tekoala Skills"
+            },
+            {
+                "image": "../../assets/img/kegiatan/kegiatan-data.jpg",
+                "alt": "Pemaparan materi Data Analytics bersama mentor"
+            },
+            {
+                "image": "../../assets/img/kegiatan/kegiatan-workshop.jpg",
+                "alt": "Sesi diskusi dan praktik laptop dalam kelas Tekoala Skills"
+            }
+        ],
+        "lists": [
+            {
+                "title": "Fitur Platform",
+                "items": [
+                    "Katalog 8 Jalur Skills berbasis proyek nyata.",
+                    "Halaman khusus Corporate & Instansi Training (B2B/B2G).",
+                    "Tekoala AI Agentic Assistant.",
+                    "Standar informasi kurikulum SKKNI & mentor BNSP.",
+                    "Alur konsultasi program gratis yang cepat."
+                ]
+            }
+        ]
+    },
+    "cta": {
+        "subTitle": "Konsultasi Gratis",
+        "title": "Butuh Platform Edukasi atau LMS Custom?",
+        "description": "Ceritakan kebutuhan lembaga pelatihan atau instansi Anda, kami siap membangunnya dari nol.",
+        "button": "Minta Penawaran"
+    }
+}

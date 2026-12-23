@@ -41,10 +41,16 @@ function pageUrl(root) {
     return `${root.siteUrl}/${path}`;
 }
 
+function areaServedList(root) {
+    const areas = (root.brand && root.brand.serviceAreas) || [];
+    if (!areas.length) return { '@type': 'Country', name: 'Indonesia' };
+    return areas.map((a) => ({ '@type': a.type || 'AdministrativeArea', name: a.name }));
+}
+
 function organization(root) {
     const orgId = `${root.siteUrl}/#organization`;
     return {
-        '@type': ['EducationalOrganization', 'LocalBusiness'],
+        '@type': ['Organization', 'LocalBusiness'],
         '@id': orgId,
         name: `${root.brand.name} ${root.brand.tagline}`,
         alternateName: root.brand.name,
@@ -55,9 +61,9 @@ function organization(root) {
         email: root.email,
         telephone: `+${root.phone}`,
         priceRange: 'Rp',
-        sameAs: [root.instagram].filter(Boolean),
+        sameAs: [root.instagram, root.skillsUrl].filter(Boolean),
         knowsAbout: root.brand.knowsAbout || [],
-        areaServed: { '@type': 'Country', name: 'Indonesia' },
+        areaServed: areaServedList(root),
         address: (root.locations || []).map((l) => ({
             '@type': 'PostalAddress',
             streetAddress: l.area,
@@ -123,7 +129,7 @@ function services(root, orgId) {
         serviceType: s.label,
         description: s.description,
         provider: { '@id': orgId },
-        areaServed: { '@type': 'Country', name: 'Indonesia' },
+        areaServed: areaServedList(root),
         hasOfferCatalog: {
             '@type': 'OfferCatalog',
             name: s.title,

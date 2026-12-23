@@ -1,8 +1,8 @@
 {
-    "page_title": "Jasa Website, Digital Marketing & Corporate Training",
+    "page_title": "Jasa Website Pemerintahan, Bisnis & Aplikasi Custom",
     "pageKey": "layanan",
     "meta": {
-        "description": "Jasa pembuatan website company profile mulai Rp 2 juta, toko online, aplikasi custom, digital marketing (Meta & Google Ads, SEO), dan corporate training.",
+        "description": "Jasa pembuatan website pemerintahan, OPD, desa, company profile mulai Rp 2 juta, toko online, aplikasi custom, dan digital marketing di Sulawesi Barat (Mamuju, Mamuju Tengah, Polman, Majene, Pasangkayu, Mamasa) & Makassar.",
         "path": "layanan"
     },
     "breadcrumb": {
@@ -98,7 +98,7 @@
     },
     "corporate": {
         "id": "corporate",
-        "image": "../../assets/img/team/team14.jpg",
+        "image": "../../assets/img/kegiatan/kegiatan-mentoring.jpg",
         "url": "/kontak",
         "title": "Corporate & Instansi Training",
         "description": "Kami merancang pelatihan in-house untuk perangkat desa, dinas, sekolah, dan perusahaan. Materi disusun dari kebutuhan nyata di lapangan, dibawakan praktisi, dan ditutup dengan evaluasi peserta agar hasilnya terukur.",

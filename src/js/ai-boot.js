@@ -34,38 +34,27 @@
         <p>Semua sudah termasuk desain responsif & basic SEO.</p>
     `,
         "pelatihan": `
-        🎓 Program pelatihan Tekoala:
-        <ul>
-            <li>- <strong>Bootcamp Web Development</strong> (10 minggu)</li>
-            <li>- <strong>Bootcamp Digital Marketing</strong> (8 minggu)</li>
-            <li>- <strong>Bootcamp AI Specialist</strong> (6 minggu)</li>
-            <li>- <strong>Bootcamp Data Analytics</strong> (8 minggu)</li>
-            <li>- Kelas Singkat: Website Tanpa Coding, Meta & TikTok Ads untuk UMKM</li>
-            <li>- Workshop AI untuk Konten & Produktivitas</li>
-            <li>- Pelatihan In-House untuk Instansi & Desa</li>
-        </ul>
-        <p>Lihat detailnya di <a href="/pelatihan">halaman Program Pelatihan</a>.</p>
+        🎓 Seluruh program pelatihan, bootcamp, dan sharing session Tekoala kini dikelola di unit edukasi kami: <strong>Tekoala Skills</strong>.<br><br>
+        Kunjungi langsung: <a href="https://skills.tekoala.id" target="_blank" rel="noopener">skills.tekoala.id</a>
     `,
         "bootcamp": `
-        💡 Biaya program untuk batch berikutnya <strong>segera kami umumkan</strong>.<br>
-        Daftar pra-pendaftaran sekarang untuk dapat info harga & jadwal paling awal.
-        <p>Tanya admin: <a href="https://wa.me/6282366667326" target="_blank"><i class="far fa-phone"></i> +62 823 6666 7326</a></p>
+        🎓 Informasi jadwal, silabus, dan pendaftaran bootcamp tersedia di unit edukasi kami: <a href="https://skills.tekoala.id" target="_blank" rel="noopener">skills.tekoala.id</a>.<br>
+        Atau tanya admin: <a href="https://wa.me/6282366667326" target="_blank"><i class="far fa-phone"></i> +62 823 6666 7326</a>
     `,
         "jadwal": `
-        📅 Jadwal batch terbaru selalu kami umumkan di Instagram <a href="https://www.instagram.com/tekoala_" target="_blank">@tekoala_</a> dan WhatsApp.<br>
-        Hubungi admin untuk info batch terdekat & sisa kuota: <a href="https://wa.me/6282366667326" target="_blank"><i class="far fa-phone"></i> +62 823 6666 7326</a>
+        📅 Jadwal kelas & event terbaru tersedia di <a href="https://skills.tekoala.id" target="_blank" rel="noopener">skills.tekoala.id</a> dan Instagram <a href="https://www.instagram.com/tekoala_" target="_blank">@tekoala_</a>.
     `,
         "layanan": `
-        📌 Layanan kami meliputi:
+        📌 Layanan pengembangan Tekoala meliputi:
         <ul>
-            <li>- Pelatihan & Bootcamp Digital</li>
-            <li>- Corporate & Instansi Training</li>
-            <li>- Pembuatan Website & Aplikasi</li>
-            <li>- Digital Marketing (Ads, Social Media, SEO)</li>
-            <li>- UI/UX Design & Branding</li>
-            <li>Silahkan Hubungi admin kami jika ingin berkolaborasi.</li>
-            <li><a href="https://wa.me/6282366667326" target="_blank"> <i class="far fa-phone"></i> +62 823 6666 7326</a>.</li>
+            <li>- Pembuatan Website & Landing Page</li>
+            <li>- Toko Online / E-Commerce & Sistem Booking</li>
+            <li>- Sistem Informasi & Aplikasi Bisnis Custom</li>
+            <li>- Digitalisasi Desa & Instansi</li>
+            <li>- AI Automation & Digital Marketing (Ads & SEO)</li>
+            <li>- Pelatihan & Bootcamp via <a href="https://skills.tekoala.id" target="_blank" rel="noopener">Tekoala Skills</a></li>
         </ul>
+        <p>Konsultasi proyek gratis: <a href="https://wa.me/6282366667326" target="_blank"><i class="far fa-phone"></i> +62 823 6666 7326</a></p>
     `,
         "proses pengerjaan": `
         ⚙️ Proses pengerjaan project kami:

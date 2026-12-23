@@ -1,29 +1,43 @@
 {
     "brand": {
         "name": "Tekoala",
-        "tagline": "Academy & Digital Agency",
-        "description": "Tekoala adalah tempat belajar skill digital sekaligus partner pengembangan website dan digital marketing untuk bisnis, UMKM, dan instansi di Indonesia.",
-        "keywords": "Tekoala, Tekoala Academy, kursus web development, bootcamp digital marketing, kursus AI, pelatihan data analytics, trainer BNSP, jasa pembuatan website, digital marketing agency, pelatihan Makassar, pelatihan Mamuju, pelatihan perangkat desa",
+        "tagline": "Web & Software Development",
+        "description": "Tekoala adalah partner pengembangan website, sistem informasi, aplikasi custom, dan solusi digital untuk bisnis, UMKM, serta instansi & desa di Indonesia. Didukung unit edukasi Tekoala Skills (skills.tekoala.id).",
+        "keywords": "Tekoala, jasa pembuatan website pemerintahan Sulawesi Barat, jasa website Sulbar, jasa pembuatan website Mamuju, jasa website Mamuju Tengah, jasa website Polewali Mandar, jasa website Majene, jasa website Pasangkayu, jasa website Mamasa, sistem informasi desa Sulbar, jasa website OPD dinas, software house Makassar, aplikasi custom, Tekoala Skills",
         "knowsAbout": [
             "Web Development",
-            "Digital Marketing",
-            "Artificial Intelligence",
-            "Data Analytics",
+            "Website Pemerintahan & OPD",
+            "Custom Software Development",
+            "Digitalisasi Desa & PPID",
+            "UI/UX Design",
+            "Artificial Intelligence & Automation",
+            "E-Commerce Development",
             "Search Engine Optimization",
-            "Meta Ads",
-            "Google Ads",
-            "Digitalisasi Desa",
-            "UI/UX Design"
+            "Digital Marketing",
+            "IT & Digital Training"
+        ],
+        "serviceAreas": [
+            { "type": "State", "name": "Sulawesi Barat" },
+            { "type": "AdministrativeArea", "name": "Kabupaten Mamuju" },
+            { "type": "AdministrativeArea", "name": "Kabupaten Mamuju Tengah" },
+            { "type": "AdministrativeArea", "name": "Kabupaten Polewali Mandar" },
+            { "type": "AdministrativeArea", "name": "Kabupaten Majene" },
+            { "type": "AdministrativeArea", "name": "Kabupaten Pasangkayu" },
+            { "type": "AdministrativeArea", "name": "Kabupaten Mamasa" },
+            { "type": "City", "name": "Kota Makassar" },
+            { "type": "State", "name": "Sulawesi Selatan" },
+            { "type": "Country", "name": "Indonesia" }
         ]
     },
     "siteUrl": "https://tekoala.id",
+    "skillsUrl": "https://skills.tekoala.id",
     "isTheme": false,
     "logoLight": "../../assets/img/logo-tekoala-light.png",
     "logoDark": "../../assets/img/logo-tekoala-dark.png",
     "email": "tekoaladigital@gmail.com",
     "phone": "6282366667326",
     "phoneDisplay": "+62 823 6666 7326",
-    "waText": "Halo Tekoala, saya mau tanya tentang program pelatihan.",
+    "waText": "Halo Tekoala, saya mau konsultasi pembuatan website / sistem digital.",
     "instagram": "https://www.instagram.com/tekoala_",
     "nav": [
         {
@@ -32,12 +46,7 @@
             "key": "index"
         },
         {
-            "label": "Program Pelatihan",
-            "url": "/pelatihan",
-            "key": "pelatihan"
-        },
-        {
-            "label": "Layanan Bisnis",
+            "label": "Layanan",
             "url": "/layanan",
             "key": "layanan"
         },
@@ -47,13 +56,19 @@
             "key": "portofolio"
         },
         {
+            "label": "Tekoala Skills",
+            "url": "https://skills.tekoala.id",
+            "key": "skills",
+            "external": true
+        },
+        {
             "label": "Kontak",
             "url": "/kontak",
             "key": "kontak"
         }
     ],
     "footer": {
-        "about": "Belajar skill digital bareng mentor praktisi, lalu terapkan langsung di proyek nyata. Kami juga membantu bisnis tumbuh lewat website dan digital marketing.",
+        "about": "Partner pengembangan website, aplikasi custom, dan sistem digital untuk bisnis, UMKM, serta instansi & desa. Unit pelatihan dan bootcamp kami beroperasi di skills.tekoala.id.",
         "address": [
             {
                 "label": "<h4>Makassar</h4><p>Kec. Tamalanrea, Kota Makassar, Sulawesi Selatan, Indonesia</p>"
@@ -64,42 +79,48 @@
         ],
         "programs": [
             {
-                "label": "Bootcamp Web Development",
-                "url": "/pelatihan?bidang=web-development#program"
+                "label": "Pembuatan Website & Landing Page",
+                "url": "/layanan#layanan"
             },
             {
-                "label": "Bootcamp Digital Marketing",
-                "url": "/pelatihan?bidang=digital-marketing#program"
+                "label": "Sistem Informasi & Aplikasi Custom",
+                "url": "/layanan#layanan"
             },
             {
-                "label": "Bootcamp AI Specialist",
-                "url": "/pelatihan?bidang=ai#program"
+                "label": "Jasa Website Pemerintahan Sulbar",
+                "url": "/jasa-website-sulawesi-barat"
             },
             {
-                "label": "Bootcamp Data Analytics",
-                "url": "/pelatihan?bidang=data#program"
+                "label": "Digitalisasi Desa & Instansi",
+                "url": "/digital-desa"
             },
             {
-                "label": "Kelas Singkat & Workshop",
-                "url": "/pelatihan?format=kelas-singkat#program"
+                "label": "Digital Marketing & SEO",
+                "url": "/layanan#layanan"
             },
             {
                 "label": "Corporate & Instansi Training",
                 "url": "/layanan#corporate"
+            },
+            {
+                "label": "Tekoala Skills (Academy)",
+                "url": "https://skills.tekoala.id",
+                "external": true
             }
         ],
         "links": [
             {
-                "label": "Jasa Pembuatan Website",
-                "url": "/layanan"
-            },
-            {
-                "label": "Jasa Digital Marketing",
+                "label": "Layanan Bisnis",
                 "url": "/layanan"
             },
             {
                 "label": "Portofolio",
                 "url": "/portofolio"
+            },
+            {
+                "label": "Tekoala Skills",
+                "url": "https://skills.tekoala.id",
+                "external": true
             },
             {
                 "label": "FAQ",
@@ -125,42 +146,42 @@
             {
                 "approved": true,
                 "type": "klien",
-                "category": "Klien Website",
+                "category": "Klien Instansi · Digital Desa",
                 "name": "Denny Ale Alfarizy",
-                "role": "Kepala Urusan Perencanaan",
+                "role": "Kaur Perencanaan Desa Tobadak",
                 "rating": "5.0",
                 "text": "Website Desa Tobadak memudahkan masyarakat dalam mengakses informasi dan layanan desa. Informasi berita, kegiatan, serta pembangunan desa kini dapat disampaikan secara lebih transparan, cepat, dan mudah diakses oleh warga.",
-                "avatar": "../../assets/img/thumb/avatar01.png"
+                "avatar": ""
             },
             {
                 "approved": true,
                 "type": "klien",
-                "category": "Klien Website",
-                "name": "Andreas Putra",
-                "role": "General Manager Villa Resort",
-                "rating": "4.7",
-                "text": "Website booking villa yang dikembangkan Tekoala membantu meningkatkan kemudahan proses reservasi. Calon tamu dapat melihat informasi villa, fasilitas, mengecek ketersediaan, hingga melakukan pemesanan secara online melalui tampilan yang praktis dan mudah digunakan.",
-                "avatar": "../../assets/img/thumb/avatar-profile.png"
-            },
-            {
-                "approved": true,
-                "type": "klien",
-                "category": "Klien Website",
+                "category": "Klien Instansi · Digital Desa",
                 "name": "Muhammad Rizky",
                 "role": "Pemerintah Desa Palongaan",
                 "rating": "5.0",
                 "text": "Website Desa Palongaan kini menjadi pusat informasi digital bagi masyarakat. Berita, informasi layanan, dan profil desa dapat diakses kapan saja. Tim Tekoala juga memberikan pendampingan sehingga perangkat desa dapat mengelola konten website secara mandiri.",
-                "avatar": "../../assets/img/thumb/avatar-profile.png"
+                "avatar": ""
             },
             {
                 "approved": true,
                 "type": "klien",
-                "category": "Klien Website",
+                "category": "Klien Website Organisasi",
                 "name": "Andi Fadliansyah",
-                "role": "Pengurus IKA Canga",
+                "role": "Pengurus IKACANGA Mamuju Tengah",
                 "rating": "4.9",
-                "text": "Landing page yang dikembangkan Tekoala membantu kami menyampaikan informasi organisasi, kegiatan, dan aktivitas alumni dengan lebih terstruktur. Proses pengerjaan berjalan cepat dengan komunikasi yang responsif dan profesional.",
-                "avatar": "../../assets/img/thumb/avatar-profile.png"
+                "text": "Website yang dikembangkan Tekoala membantu kami menyampaikan informasi organisasi, kegiatan, dan aktivitas budaya dengan lebih terstruktur. Proses pengerjaan berjalan cepat dengan komunikasi yang responsif dan profesional.",
+                "avatar": ""
+            },
+            {
+                "approved": true,
+                "type": "klien",
+                "category": "Klien Website & Reservasi",
+                "name": "Fajar Ramadhan",
+                "role": "Pemilik Kafe",
+                "rating": "4.8",
+                "text": "Sistem reservasi online membantu pengelolaan pemesanan meja menjadi lebih praktis dan terorganisir. Pesanan pelanggan tidak lagi tercecer di percakapan WhatsApp sehingga proses pelayanan menjadi lebih efisien.",
+                "avatar": ""
             },
             {
                 "approved": true,
@@ -170,25 +191,25 @@
                 "role": "Pelaku Usaha Bawang Merah",
                 "rating": "5.0",
                 "text": "Landing page dari Tekoala membantu memperkenalkan produk bawang merah kami secara lebih luas. Calon pelanggan dapat melihat informasi produk dan menghubungi kami langsung melalui WhatsApp dengan lebih mudah.",
-                "avatar": "../../assets/img/thumb/avatar-profile.png"
+                "avatar": ""
             },
             {
                 "approved": true,
                 "type": "klien",
-                "category": "Klien Website",
-                "name": "Fajar Ramadhan",
-                "role": "Pemilik Kafe",
-                "rating": "4.8",
-                "text": "Sistem reservasi online membantu pengelolaan pemesanan meja menjadi lebih praktis dan terorganisir. Pesanan pelanggan tidak lagi tercecer di percakapan WhatsApp sehingga proses pelayanan menjadi lebih efisien.",
-                "avatar": "../../assets/img/thumb/avatar-profile.png"
+                "category": "Klien Website & Booking",
+                "name": "Andreas Putra",
+                "role": "General Manager Villa Resort",
+                "rating": "4.7",
+                "text": "Website booking villa yang dikembangkan Tekoala membantu meningkatkan kemudahan proses reservasi. Calon tamu dapat melihat informasi villa, fasilitas, mengecek ketersediaan, hingga melakukan pemesanan secara online melalui tampilan yang praktis dan mudah digunakan.",
+                "avatar": ""
             },
             {
                 "approved": true,
                 "type": "alumni",
-                "category": "Alumni Pelatihan",
+                "category": "Pendampingan · Tekoala Skills",
                 "name": "Muh Ical",
                 "role": "Perangkat Desa Palongaan",
-                "rating": "",
+                "rating": "5.0",
                 "text": "Pelatihannya praktis dan mudah diikuti, bahkan untuk kami yang jarang memakai komputer. Sekarang kami bisa mengelola website desa dan administrasi secara mandiri.",
                 "avatar": ""
             }

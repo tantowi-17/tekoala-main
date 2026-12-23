@@ -1309,6 +1309,7 @@ ul.useful-link.list-single li {
 .banner-style-eight-area .card-style-one.hero-card,
 .bg-dark .banner-style-eight-area .card-style-one.hero-card {
     padding: 34px 32px;
+    height: auto;
     justify-content: flex-start;
     border: 1.5px solid transparent;
     background:
@@ -1329,11 +1330,11 @@ ul.useful-link.list-single li {
 
     > * {
         opacity: 0;
-        animation: hero-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+        animation: hero-rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
     }
 
     @for $i from 1 through 7 {
-        > *:nth-child(#{$i}) { animation-delay: #{1.2s + $i * 0.12s}; }
+        > *:nth-child(#{$i}) { animation-delay: #{0.1s + $i * 0.08s}; }
     }
 
     h3 {
@@ -1882,10 +1883,28 @@ ul.useful-link.list-single li {
     }
 }
 
-.project-author-details ul li .pf-tech li {
-    display: inline-block;
-    border-top: 1px solid rgba(128, 128, 128, 0.45);
-    padding: 3px 12px;
+.project-author-details .right-info ul.pf-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+
+    li,
+    li:first-child {
+        display: inline-flex;
+        align-items: center;
+        width: auto;
+        grid-template-columns: none;
+        padding: 6px 16px;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 30px;
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--white);
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.4;
+    }
 }
 
 .portfolio-list {
@@ -2198,4 +2217,96 @@ ul.useful-link.list-single li {
 .wa-form-msg.ended-notice {
     color: #fca5a5 !important;
     font-weight: 600;
+}
+
+// Grid cakupan wilayah layanan (SEO regional Sulawesi Barat)
+.service-areas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+
+    @media (max-width: 991px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 575px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.service-area-card {
+    padding: 30px 26px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: linear-gradient(0deg, var(--dark-optional) 20%, #1d1d1d 100%);
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+
+    &:hover {
+        border-color: var(--color-primary);
+        transform: translateY(-4px);
+    }
+
+    p {
+        font-size: 15px;
+        opacity: 0.85;
+        margin-bottom: 18px;
+    }
+}
+
+.service-area-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+
+    h3 {
+        font-size: 21px;
+        margin: 2px 0 0;
+        color: var(--white);
+    }
+}
+
+.service-area-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(201, 243, 29, 0.14);
+    color: var(--color-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.service-area-tag {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--color-primary);
+}
+
+.service-area-list {
+    list-style: none;
+    padding: 0;
+    margin: auto 0 0;
+    display: grid;
+    gap: 8px;
+    font-size: 14px;
+
+    li {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    i {
+        color: var(--color-primary);
+        margin-top: 4px;
+        font-size: 12px;
+    }
 }

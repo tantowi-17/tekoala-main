@@ -1,0 +1,91 @@
+{
+    "page_title": "Tabeq.id: Kamus & Chatbot AI Bahasa Mamuju | Portofolio Tekoala",
+    "pageKey": "portofolio",
+    "meta": {
+        "description": "Chatbot AI dan Kamus Digital Bahasa Mamuju berbasis Kamus Umum Bahasa Mamuju (FIB Unhas & Disparbud Kab. Mamuju 2018), lengkap dengan Aksara Lontara dan latihan kosakata.",
+        "path": "proyek-tabeq"
+    },
+    "breadcrumb": {
+        "title": "Tabeq.id",
+        "current": "Portofolio"
+    },
+    "caseStudy": {
+        "heroImage": "../../assets/img/portfolio/proyek/tabeq.jpg",
+        "heroAlt": "Tampilan aplikasi AI Tabeq.id — Kamus & Chatbot AI Bahasa Mamuju",
+        "liveUrl": "https://tabeq.id/",
+        "tags": [
+            {
+                "label": "AI & Chatbot",
+                "url": "/portofolio"
+            },
+            {
+                "label": "Pelestarian Bahasa Daerah",
+                "url": "/portofolio"
+            }
+        ],
+        "title": "Tabeq.id: Kamus Digital & Chatbot AI Bahasa Mamuju",
+        "client": "Inisiatif Digital Budaya & Bahasa Daerah (Tabeq.id)",
+        "tech": [
+            "AI / LLM",
+            "Web App",
+            "Tailwind CSS",
+            "Aksara Lontara"
+        ],
+        "scope": [
+            "Desain antarmuka percakapan AI modern",
+            "Pengembangan chatbot AI berbasis Kamus Umum Bahasa Mamuju (2018)",
+            "Modul penerjemah, indeks kamus A–Z, tata bahasa & Aksara Lontara",
+            "Fitur latihan kosakata, forum diskusi & kontribusi kata komunitas"
+        ],
+        "problem": {
+            "summary": "Akses terhadap kosakata, tata bahasa, dan konteks budaya Bahasa Mamuju masih terbatas pada buku kamus cetak sehingga generasi muda dan peneliti kesulitan mempelajarinya secara interaktif.",
+            "points": [
+                "Kamus Umum Bahasa Mamuju dalam format cetak tidak mudah dicari cepat dari ponsel.",
+                "Pembelajar membutuhkan penjelasan konteks budaya, imbuhan, dan contoh kalimat secara langsung.",
+                "Belum ada wadah interaktif untuk berlatih kosakata, mengenal Aksara Lontara, sekaligus melibatkan komunitas dalam kontribusi kata."
+            ]
+        },
+        "solution": {
+            "summary": "Kami membangun Tabeq.id, aplikasi web AI dan kamus digital Bahasa Mamuju berbasis Kamus Umum Bahasa Mamuju (FIB Universitas Hasanuddin & Disparbud Kabupaten Mamuju, 2018).",
+            "points": [
+                "Chat Tabeq (Asisten AI): menjawab terjemahan, arti kalimat, imbuhan, serta makna budaya Mamuju dalam antarmuka percakapan yang ramah.",
+                "Modul Penerjemah, Indeks Kamus A–Z, Kaidah & Tata Bahasa, serta pengenalan Aksara Lontara.",
+                "Fitur interaktif Latihan Kosakata, Pengenalan Budaya, Forum Diskusi, dan Kontribusi Kata dari pengguna.",
+                "Dukungan dwibahasa antarmuka (Indonesia & English) serta desain mode gelap yang nyaman dibaca."
+            ]
+        },
+        "results": {
+            "summary": "Bahasa dan budaya Mamuju kini dapat dipelajari kapan saja melalui platform AI modern yang akurat secara rujukan dan terbuka bagi partisipasi komunitas.",
+            "points": [
+                "Rujukan Kamus Umum Bahasa Mamuju (2018) kini bisa diakses interaktif lewat percakapan AI maupun indeks A–Z.",
+                "Memudahkan masyarakat, pelajar, dan diaspora Mamuju berlatih kosakata serta mengenal Aksara Lontara.",
+                "Menjadi contoh nyata penerapan teknologi AI untuk pelestarian bahasa dan budaya lokal."
+            ]
+        },
+        "gallery": [
+            {
+                "image": "../../assets/img/portfolio/proyek/tabeq.jpg",
+                "alt": "Antarmuka Chat AI dan menu lengkap Tabeq.id"
+            }
+        ],
+        "lists": [
+            {
+                "title": "Fitur Utama Platform",
+                "items": [
+                    "Chat Tabeq (Chatbot AI berbasis Kamus Umum Bahasa Mamuju 2018).",
+                    "Penerjemah & Indeks Kamus A–Z.",
+                    "Kaidah & Tata Bahasa Mamuju.",
+                    "Pengenalan Aksara Lontara & Budaya Mamuju.",
+                    "Latihan Kosakata interaktif.",
+                    "Forum Diskusi & Kontribusi Kata komunitas."
+                ]
+            }
+        ]
+    },
+    "cta": {
+        "subTitle": "Konsultasi Gratis",
+        "title": "Ingin Membangun Aplikasi AI atau Chatbot Custom?",
+        "description": "Ceritakan ide produk AI, knowledge-base, atau aplikasi web Anda — tim kami siap mewujudkannya.",
+        "button": "Minta Penawaran"
+    }
+}

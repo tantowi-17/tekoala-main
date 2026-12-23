@@ -37,6 +37,9 @@ RewriteRule ^php\.ini$ - [F]
 RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
 RewriteRule ^index\.html$ / [R=301,L]
 
+# Redirect unit edukasi lama (/pelatihan & /daftar) ke https://skills.tekoala.id
+RewriteRule ^(pelatihan|daftar)(\.html)?/?$ https://skills.tekoala.id/ [R=301,L]
+
 # /pelatihan.html -> /pelatihan (query string ikut terbawa)
 RewriteCond %{THE_REQUEST} \s/[^\s?]+\.html[\s?]
 RewriteRule ^([a-z0-9-]+)\.html$ /$1 [R=301,L]

@@ -1,7 +1,7 @@
 /* ===================================================================
     
     Author          : Valid Theme
-    Template Name   : Dixor - Creative Digital Agency Template
+    Template Name   :  - Creative Digital Agency Template
     Version         : 1.0
     
 * ================================================================= */

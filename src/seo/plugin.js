@@ -20,7 +20,7 @@ class SeoFilesPlugin {
     }
 
     pages() {
-        const order = ['index', 'pelatihan', 'layanan', 'kontak'];
+        const order = ['index', 'layanan', 'jasa-website-sulawesi-barat', 'portofolio', 'kontak'];
         const rank = (n) => (order.includes(n) ? order.indexOf(n) : order.length);
         return fs.readdirSync(this.pagesDir)
             .filter((f) => f.endsWith('.hbs'))
@@ -46,15 +46,15 @@ class SeoFilesPlugin {
 
     sitemap(g, pages) {
         const today = new Date().toISOString().slice(0, 10);
-        const priority = { index: '1.0', pelatihan: '0.9', layanan: '0.8', kontak: '0.6' };
+        const priority = { index: '1.0', layanan: '0.9', 'jasa-website-sulawesi-barat': '0.9', portofolio: '0.9', kontak: '0.7' };
         const urls = pages.map(({ name, data }) => {
             const loc = `${g.siteUrl}/${SeoFilesPlugin.pathOf({ name, data })}`;
             return [
                 '  <url>',
                 `    <loc>${loc}</loc>`,
                 `    <lastmod>${today}</lastmod>`,
-                `    <changefreq>${name === 'index' || name === 'pelatihan' ? 'weekly' : 'monthly'}</changefreq>`,
-                `    <priority>${priority[name] || '0.5'}</priority>`,
+                `    <changefreq>${name === 'index' || name === 'portofolio' ? 'weekly' : 'monthly'}</changefreq>`,
+                `    <priority>${priority[name] || '0.6'}</priority>`,
                 '  </url>',
             ].join('\n');
         });
@@ -65,30 +65,16 @@ class SeoFilesPlugin {
     llms(g, pages) {
         const page = (n) => (pages.find((p) => p.name === n) || {}).data || {};
         const home = page('index');
-        const pel = page('pelatihan');
         const lay = page('layanan');
+        const porto = page('portofolio');
         const url = (p) => `${g.siteUrl}/${p}`;
         const out = [];
 
-        out.push(`# ${g.brand.name} ${g.brand.tagline}`, '');
+        out.push(`# ${g.brand.name} — ${g.brand.tagline}`, '');
         out.push(`> ${g.brand.description}`, '');
-        out.push(`Tekoala menyediakan dua hal: (1) pelatihan dan bootcamp skill digital (web development, digital marketing, AI, data analytics) untuk individu, UMKM, perangkat desa, dan instansi; (2) jasa pembuatan website, aplikasi, dan digital marketing untuk bisnis dan instansi. Berbasis di ${(g.locations || []).map((l) => `${l.area}, ${l.locality}, ${l.region}`).join(' dan ')}, melayani seluruh Indonesia (online).`, '');
+        out.push(`Tekoala berfokus pada pengembangan website, aplikasi bisnis custom, website pemerintahan/OPD, sistem informasi desa & instansi, serta AI automation & digital marketing. Berbasis di ${(g.locations || []).map((l) => `${l.area}, ${l.locality}, ${l.region}`).join(' dan ')}, melayani khusus wilayah Sulawesi Barat (Kabupaten Mamuju, Mamuju Tengah, Polewali Mandar, Majene, Pasangkayu, dan Mamasa), Makassar/Sulawesi Selatan, hingga seluruh Indonesia. Unit edukasi dan pelatihan beroperasi di Tekoala Skills (${g.skillsUrl || 'https://skills.tekoala.id'}).`, '');
 
-        const upcoming = ((g.events && g.events.items) || []).filter((e) => e.end && new Date(e.end) >= new Date());
-        if (upcoming.length) {
-            out.push('## Event Mendatang', '');
-            upcoming.forEach((e) => out.push(`- **${e.title}** bersama ${e.speaker} (${e.speakerRole}): ${e.dayLabel}, ${e.dateLabel}, ${e.timeLabel}. ${e.format}. ${e.price}${e.audience ? ` (${e.audience})` : ''}. ${e.description} Daftar via WhatsApp https://wa.me/${g.phone}.`));
-            out.push('');
-        }
-
-        out.push('## Program Pelatihan', '');
-        resolvePrograms(pel.programs, g.programCatalog).forEach((p) => {
-            const price = p.priceNormal ? `${p.price} (normal ${p.priceNormal})` : p.price;
-            out.push(`- **${p.title}** (${p.format}, ${p.duration}, level ${p.level}, bidang ${p.category || '-'}): ${p.description} Biaya: ${price}.`);
-        });
-        out.push('', `Daftar lengkap dan filter kelas: ${url('pelatihan')}`, '');
-
-        out.push('## Layanan Bisnis', '');
+        out.push('## Layanan Utama', '');
         ((lay.services && lay.services.items) || []).forEach((s) => {
             out.push(`- **${s.title}** (${s.label}): ${s.description} Meliputi: ${(s.list || []).join(', ')}.`);
         });
@@ -97,6 +83,18 @@ class SeoFilesPlugin {
         });
         if (lay.pricing && lay.pricing.footnote) out.push(`- ${stripHtml(lay.pricing.footnote)}`);
         out.push('', `Detail layanan: ${url('layanan')}`, '');
+
+        const projects = (porto.portfolio && porto.portfolio.items) || [];
+        if (projects.length) {
+            out.push('## Portofolio', '');
+            projects.forEach((p) => {
+                out.push(`- **${p.title}** (${p.category}): ${p.description} — ${url((p.url || '').replace(/^\//, ''))}`);
+            });
+            out.push('', `Semua portofolio: ${url('portofolio')}`, '');
+        }
+
+        out.push('## Unit Bisnis Edukasi — Tekoala Skills', '');
+        out.push(`- Program bootcamp, sharing session, dan pelatihan in-house dikelola di ${g.skillsUrl || 'https://skills.tekoala.id'}.`, '');
 
         const team = home.team || {};
         if ((team.items || []).length) {
@@ -108,7 +106,7 @@ class SeoFilesPlugin {
             out.push('');
         }
 
-        const faqs = [...((home.faq && home.faq.items) || []), ...((pel.faq && pel.faq.items) || [])];
+        const faqs = [...((home.faq && home.faq.items) || [])];
         if (faqs.length) {
             out.push('## FAQ', '');
             const seen = new Set();

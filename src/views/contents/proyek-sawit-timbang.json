@@ -1,89 +1,91 @@
 {
-    "page_title": "Sawit Timbang: Sistem Timbangan Sawit | Portofolio Tekoala",
+    "page_title": "TimbanganSawit.id: Platform SaaS Timbangan Sawit Multi-Unit | Portofolio Tekoala",
     "pageKey": "portofolio",
     "meta": {
-        "description": "Kami membangun sistem jembatan timbang digital yang menghitung Gross, Tare, dan Netto otomatis, lengkap dengan laporan dan hak akses.",
+        "description": "Platform SaaS timbangan kelapa sawit multi-unit untuk RAM, PKS, Kelompok Tani & Holding: hitung Bruto–Tara–Sortasi otomatis, slip QR/Barcode 1-klik WhatsApp, dan pantau harga TBS 22 provinsi.",
         "path": "proyek-sawit-timbang"
     },
     "breadcrumb": {
-        "title": "Sawit Timbang: Sistem Timbangan Sawit",
+        "title": "TimbanganSawit.id",
         "current": "Portofolio"
     },
     "caseStudy": {
         "heroImage": "../../assets/img/portfolio/proyek/sawit-timbang.jpg",
-        "heroAlt": "Tampilan Sawit Timbang: Sistem Timbangan Sawit",
-        "liveUrl": "https://timbangan-sawit.netlify.app/",
+        "heroAlt": "Tampilan platform TimbanganSawit.id untuk PKS, RAM, dan Kelompok Tani",
+        "liveUrl": "https://timbangansawit.id/",
         "tags": [
             {
-                "label": "Aplikasi Web",
+                "label": "SaaS Agribisnis",
                 "url": "/portofolio"
             },
             {
-                "label": "Agribisnis",
+                "label": "Aplikasi Web",
                 "url": "/portofolio"
             }
         ],
-        "title": "Sawit Timbang: Sistem Timbangan Sawit",
-        "client": "Proyek demo Tekoala",
+        "title": "TimbanganSawit.id: Platform SaaS Timbangan Sawit Multi-Unit",
+        "client": "Produk SaaS Agribisnis (TimbanganSawit.id)",
+        "tech": [
+            "Web SaaS",
+            "Bootstrap",
+            "WhatsApp Integration",
+            "QR / Barcode"
+        ],
         "scope": [
-            "Analisis alur timbang",
-            "Aplikasi web & dashboard",
-            "Halaman landing & harga langganan"
+            "Analisis alur bisnis RAM, PKS & Kelompok Tani",
+            "Pengembangan aplikasi SaaS multi-unit terisolasi",
+            "Slip nota A5 ber-QR/Barcode & kirim 1-klik WhatsApp",
+            "Peta harga TBS real-time 22 provinsi & landing page"
         ],
         "problem": {
-            "summary": "Penimbangan TBS di PKS dan RAM sering dicatat manual sehingga rawan salah hitung dan manipulasi data.",
+            "summary": "Operasional penimbangan Tandan Buah Segar (TBS) di RAM, Kelompok Tani, hingga PKS masih banyak mengandalkan catatan kertas sehingga rawan selisih tonase, rekap manual yang lambat, dan kebocoran data antar cabang.",
             "points": [
-                "Perhitungan Gross, Tare, dan Netto manual.",
-                "Riwayat timbangan bisa diubah.",
-                "Laporan tonase lambat disiapkan."
+                "Perhitungan Bruto, Tara, Netto, dan potongan sortasi manual rawan kesalahan hitung dan manipulasi.",
+                "Rekonsiliasi tonase antara kebun anggota kelompok tani dan tonase pabrik memakan waktu lama.",
+                "Pemilik usaha dengan banyak unit timbangan (Holding) kesulitan memantau profit sortasi secara real-time dengan isolasi data yang aman."
             ]
         },
         "solution": {
-            "summary": "Kami membangun sistem jembatan timbang digital yang menghitung Gross, Tare, dan Netto otomatis, lengkap dengan laporan dan hak akses.",
+            "summary": "Kami membangun TimbanganSawit.id, platform SaaS jembatan timbang digital multi-unit yang dirancang khusus untuk realita bisnis sawit Indonesia—dari RAM mandiri hingga Holding multi-cabang.",
             "points": [
-                "Timbang masuk (Gross) dan keluar (Tare).",
-                "Netto dan harga bayar dihitung otomatis.",
-                "Riwayat terkunci setelah disimpan.",
-                "Dashboard tonase dan jumlah truk."
+                "Pencatatan Bruto, Tara, Netto, potongan sortasi (Kg & Rupiah), hingga perhitungan margin keuntungan secara otomatis.",
+                "Cetak slip nota A5 (14,8 × 21 cm + terbilang) ber-QR/Barcode serta fitur kirim slip ke petani lewat 1-klik WhatsApp.",
+                "Kontrol anti-fraud dan arsitektur isolasi data 100% antar unit timbangan untuk kebutuhan Holding multi-cabang.",
+                "Rekonsiliasi tonase Kelompok Tani dan pemantauan peta harga TBS live di 22 provinsi (APKASINDO) & CPO dunia."
             ]
         },
         "results": {
-            "summary": "Proses penimbangan lebih cepat dan datanya lebih terjaga.",
+            "summary": "Operasional jembatan timbang beralih dari catatan kertas ke sistem digital yang transparan, akurat, dan mempermudah kontrol profit secara real-time.",
             "points": [
-                "Kesalahan hitung manual berkurang.",
-                "Data aman dengan hak akses operator dan admin.",
-                "Laporan real-time."
+                "Selisih hitung manual dan risiko manipulasi data timbangan ditekan lewat pencatatan otomatis dan hak akses ketat.",
+                "Petani menerima slip timbangan lebih cepat dan transparan langsung melalui WhatsApp.",
+                "Pemilik RAM, Koperasi, hingga Holding dapat memantau laporan keuntungan sortasi mingguan hingga tahunan dari satu dashboard."
             ]
         },
         "gallery": [
             {
                 "image": "../../assets/img/portfolio/proyek/sawit-timbang-full.jpg",
-                "alt": "Halaman lengkap Sawit Timbang"
+                "alt": "Tampilan lengkap platform TimbanganSawit.id"
             }
         ],
         "lists": [
             {
-                "title": "Fitur Sistem",
+                "title": "Fitur Utama Platform",
                 "items": [
-                    "Timbang masuk dan keluar.",
-                    "Perhitungan otomatis.",
-                    "Anti-fraud (riwayat terkunci).",
-                    "Dashboard real-time.",
-                    "Paket langganan."
+                    "Hitung Bruto, Tara, Netto & keuntungan sortasi otomatis.",
+                    "Slip ATS ukuran A5 ber-QR/Barcode + terbilang.",
+                    "Kirim slip petani 1-klik via WhatsApp.",
+                    "Kontrol anti-fraud & isolasi data 100% antar unit timbangan.",
+                    "Rekonsiliasi tonase Kelompok Tani & Koperasi.",
+                    "Peta Harga TBS Live 22 Provinsi."
                 ]
             }
-        ],
-        "tech": [
-            "HTML",
-            "Bootstrap",
-            "JavaScript",
-            "Netlify"
         ]
     },
     "cta": {
         "subTitle": "Konsultasi Gratis",
-        "title": "Punya Proyek Serupa?",
-        "description": "Ceritakan kebutuhan Anda, kami balas dengan rekomendasi solusi dan estimasi biaya.",
+        "title": "Butuh Aplikasi SaaS atau Sistem Operasional Bisnis?",
+        "description": "Ceritakan alur operasional usaha Anda, kami bantu bangun sistem custom yang tepat guna.",
         "button": "Minta Penawaran"
     }
 }

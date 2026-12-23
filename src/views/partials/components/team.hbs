@@ -51,8 +51,8 @@
                                 {{/if}}
                             </ul>
                             {{#if this.program.url}}
-                            <a class="mentor-program" href="{{this.program.url}}" title="{{this.program.label}}">
-                                Lihat Kelas <i class="fas fa-arrow-right"></i>
+                            <a class="mentor-program" href="{{this.program.url}}"{{#if this.program.external}} target="_blank" rel="noopener"{{/if}} title="{{this.program.label}}">
+                                {{#if this.program.cta}}{{this.program.cta}}{{else}}Tekoala Skills{{/if}} <i class="fas fa-arrow-right"></i>
                             </a>
                             {{/if}}
                         </div>

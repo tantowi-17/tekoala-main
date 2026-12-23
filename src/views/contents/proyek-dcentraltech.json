@@ -1,0 +1,89 @@
+{
+    "page_title": "PT. DCentral Teknologi Nusantara (dcentraltech.com) | Portofolio Tekoala",
+    "pageKey": "portofolio",
+    "meta": {
+        "description": "Website company profile dan showcase solusi E-Government SPBE, Satu Data, dan sistem enterprise milik PT. DCentral Teknologi Nusantara.",
+        "path": "proyek-dcentraltech"
+    },
+    "breadcrumb": {
+        "title": "PT. DCentral Teknologi Nusantara",
+        "current": "Portofolio"
+    },
+    "caseStudy": {
+        "heroImage": "../../assets/img/portfolio/proyek/dcentraltech.jpg",
+        "heroAlt": "Tampilan website PT. DCentral Teknologi Nusantara (dcentraltech.com)",
+        "liveUrl": "https://dcentraltech.com/",
+        "tags": [
+            {
+                "label": "Company Profile",
+                "url": "/portofolio"
+            },
+            {
+                "label": "E-Government & Enterprise",
+                "url": "/portofolio"
+            }
+        ],
+        "title": "Website Korporat PT. DCentral Teknologi Nusantara",
+        "client": "PT. DCentral Teknologi Nusantara",
+        "tech": [
+            "Laravel",
+            "React",
+            "Tailwind CSS"
+        ],
+        "scope": [
+            "UI/UX Design & Copywriting B2G/B2B",
+            "Pengembangan web company profile modern",
+            "Modul simulasi estimasi proyek & katalog layanan",
+            "Optimasi SEO & performa"
+        ],
+        "problem": {
+            "summary": "Sebagai perusahaan teknologi yang melayani instansi pemerintahan (SPBE/Satu Data) dan korporasi, PT. DCentral Teknologi Nusantara membutuhkan website resmi yang meyakinkan secara legalitas, standar teknis, dan kesiapan pengadaan.",
+            "points": [
+                "Calon klien pemerintah dan BUMN membutuhkan kejelasan legalitas (NIB PMDN, E-Katalog/INAPROC) sejak pandangan pertama.",
+                "Layanan teknis seperti SPBE, integrasi BSrE BSSN, dan keamanan OWASP perlu disampaikan secara ringkas dan mudah dipahami pengambil keputusan.",
+                "Diperlukan fitur interaktif untuk memudahkan calon klien melihat portofolio dan menyimulasikan estimasi proyek."
+            ]
+        },
+        "solution": {
+            "summary": "Kami merancang website korporat berorientasi kepercayaan (trust-first) dengan arsitektur informasi khusus untuk segmen Pemerintahan dan Korporasi.",
+            "points": [
+                "Hero section dengan panel interaktif Arsitektur & Kesiapan Sistem (Cluster Pemerintahan & Cluster Korporasi).",
+                "Penonjolan indikator legalitas (PT · NIB PMDN, E-Katalog LKPP/LPSE, 100% Hak Kepemilikan Source Code, dokumen KAK/UAT/BAST).",
+                "Halaman layanan, portofolio live, stack teknologi, unduh Company Profile, serta fitur Simulasi Estimasi Proyek.",
+                "Struktur SEO lokal & nasional untuk kata kunci E-Government, SPBE, dan sistem informasi."
+            ]
+        },
+        "results": {
+            "summary": "Website resmi menjadi etalase kredibilitas yang siap digunakan untuk presentasi tender, pengadaan pemerintah, maupun penawaran korporasi.",
+            "points": [
+                "Informasi kepatuhan regulasi, keamanan, dan legalitas tampil jelas di atas lipatan (above the fold).",
+                "Calon klien dapat langsung mengunduh Company Profile atau menyimulasikan kebutuhan proyek.",
+                "Desain bersih, cepat, dan profesional di desktop maupun perangkat mobile."
+            ]
+        },
+        "gallery": [
+            {
+                "image": "../../assets/img/portfolio/proyek/dcentraltech-full.jpg",
+                "alt": "Tampilan lengkap website PT. DCentral Teknologi Nusantara"
+            }
+        ],
+        "lists": [
+            {
+                "title": "Fitur Website",
+                "items": [
+                    "Panel Kesiapan Sistem (Cluster Pemerintahan & Korporasi).",
+                    "Simulasi Estimasi Proyek interaktif.",
+                    "Katalog 6 Pilar Layanan & Showcase Portofolio.",
+                    "Akses unduh Company Profile & Konsultasi Penawaran.",
+                    "Optimasi SEO & desain responsif."
+                ]
+            }
+        ]
+    },
+    "cta": {
+        "subTitle": "Konsultasi Gratis",
+        "title": "Ingin Website Korporat yang Siap Tender & B2B?",
+        "description": "Ceritakan profil perusahaan Anda, kami bantu merancang website yang kredibel dan terstruktur.",
+        "button": "Minta Penawaran"
+    }
+}

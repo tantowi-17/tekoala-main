@@ -1,13 +1,13 @@
 {
-    "page_title": "Portofolio Tekoala: Website, Sistem Desa & Toko Online",
+    "page_title": "Portofolio Tekoala: Website, SaaS, Sistem Desa & Portal Digital",
     "pageKey": "portofolio",
     "meta": {
-        "description": "Portofolio Tekoala: website dan sistem informasi desa, website booking, toko online, dan proyek digital lain yang pernah kami kerjakan.",
+        "description": "Portofolio Tekoala: platform SaaS agribisnis, website korporat & E-Government, portal E-Journal OJS, sistem informasi desa, hingga platform edukasi.",
         "path": "portofolio"
     },
     "breadcrumb": {
         "title": "Portofolio Tekoala",
-        "description": "Proyek nyata yang pernah kami bangun untuk desa, instansi, dan bisnis.",
+        "description": "Proyek nyata yang pernah kami bangun untuk perusahaan, instansi, desa, dan bisnis.",
         "current": "Portofolio"
     },
     "portfolio": {
@@ -29,7 +29,7 @@
             },
             {
                 "key": "edukasi",
-                "label": "Edukasi"
+                "label": "Edukasi & Jurnal"
             }
         ],
         "items": [
@@ -46,6 +46,74 @@
                     "JavaScript",
                     "AOS",
                     "Netlify"
+                ]
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/tabeq.jpg",
+                "category": "AI & Chatbot",
+                "filter": "aplikasi",
+                "title": "Tabeq.id: Kamus & AI Bahasa Mamuju",
+                "description": "Chatbot AI dan kamus digital Bahasa Mamuju berbasis Kamus Umum (2018), lengkap dengan penerjemah, Aksara Lontara, dan latihan kosakata.",
+                "url": "/proyek-tabeq",
+                "tech": [
+                    "AI / LLM",
+                    "Web App",
+                    "Tailwind CSS",
+                    "Aksara Lontara"
+                ]
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/sawit-timbang.jpg",
+                "category": "SaaS Agribisnis",
+                "filter": "aplikasi",
+                "title": "TimbanganSawit.id",
+                "description": "Platform SaaS timbangan sawit multi-unit untuk RAM, PKS & Kelompok Tani: hitung Bruto–Tara–Sortasi otomatis, slip QR 1-klik WA, dan harga TBS 22 provinsi.",
+                "url": "/proyek-sawit-timbang",
+                "tech": [
+                    "Web SaaS",
+                    "Bootstrap",
+                    "WhatsApp Integration",
+                    "QR / Barcode"
+                ]
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/dcentraltech.jpg",
+                "category": "Company Profile & E-Gov",
+                "filter": "website",
+                "title": "PT. DCentral Teknologi Nusantara",
+                "description": "Website korporat dan showcase solusi E-Government SPBE, Satu Data, dan sistem enterprise lengkap dengan simulasi estimasi proyek.",
+                "url": "/proyek-dcentraltech",
+                "tech": [
+                    "Laravel",
+                    "React",
+                    "Tailwind CSS"
+                ]
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/ejournal-dcentraltech.jpg",
+                "category": "E-Journal / OJS",
+                "filter": "edukasi",
+                "title": "Journal of Computer System Engineering",
+                "description": "Portal publikasi jurnal ilmiah Open Access (OJS) dengan tema kustom, double-blind peer review, Crossref DOI, dan dwibahasa ID/EN.",
+                "url": "/proyek-ejournal-dcentraltech",
+                "tech": [
+                    "OJS",
+                    "PHP",
+                    "Bootstrap",
+                    "jQuery"
+                ]
+            },
+            {
+                "image": "../../assets/img/portfolio/proyek/skills-tekoala.jpg",
+                "category": "Platform Edukasi",
+                "filter": "edukasi",
+                "title": "Tekoala Skills",
+                "description": "Platform pelatihan Data, AI & Teknologi standar SKKNI & mentor BNSP dengan 8 jalur skills, segmen B2B/B2G, dan Tekoala AI Assistant.",
+                "url": "/proyek-skills-tekoala",
+                "tech": [
+                    "Laravel",
+                    "React",
+                    "AI Assistant"
                 ]
             },
             {
@@ -129,20 +197,6 @@
                 "tech": [
                     "HTML",
                     "CSS",
-                    "JavaScript",
-                    "Netlify"
-                ]
-            },
-            {
-                "image": "../../assets/img/portfolio/proyek/sawit-timbang.jpg",
-                "category": "Aplikasi Bisnis",
-                "filter": "aplikasi",
-                "title": "Sawit Timbang",
-                "description": "Sistem timbangan sawit digital: hitung Gross, Tare, Netto otomatis dengan dashboard dan laporan.",
-                "url": "/proyek-sawit-timbang",
-                "tech": [
-                    "HTML",
-                    "Bootstrap",
                     "JavaScript",
                     "Netlify"
                 ]
